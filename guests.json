@@ -1,39 +1,61 @@
 {
   "guests": [
     {
-      "name": "Bob Wilson"
+      "name": "Alice Johnson",
+      "ageCategory": "adult"
     },
     {
-      "name": "Alice Johnson"
+      "name": "Charlie Brown",
+      "ageCategory": "teenager"
     },
     {
-      "name": "Charlie Brown"
+      "name": "Diana Prince",
+      "ageCategory": "adult",
+      "dietaryRestrictions": "Vegan"
     },
     {
-      "name": "Diana Prince"
+      "name": "Eve Martinez",
+      "ageCategory": "adult"
     },
     {
-      "name": "Eve Martinez"
-    },
-    {
-      "name": "Frank Chen"
+      "name": "Frank Chen",
+      "ageCategory": "adult"
     },
     {
       "isGroup": true,
       "groupName": "Anderson Couple",
       "members": [
-        "Mike Anderson",
-        "Lisa Anderson"
+        {
+          "name": "Mike Anderson",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Lisa Anderson",
+          "ageCategory": "adult",
+          "dietaryRestrictions": "Vegetarian"
+        }
       ]
     },
     {
       "isGroup": true,
       "groupName": "Garcia Family",
       "members": [
-        "Carlos Garcia",
-        "Maria Garcia",
-        "Sofia Garcia",
-        "Lucas Garcia"
+        {
+          "name": "Carlos Garcia",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Maria Garcia",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Sofia Garcia",
+          "ageCategory": "child"
+        },
+        {
+          "name": "Baby Lucas Garcia",
+          "ageCategory": "baby"
+        }
       ]
     }
   ],
@@ -42,10 +64,13 @@
       "name": "Table 1",
       "guests": [
         {
-          "name": "John Smith"
+          "name": "Jane Doe",
+          "ageCategory": "adult",
+          "dietaryRestrictions": "Pescatarian"
         },
         {
-          "name": "Jane Doe"
+          "name": "John Smith",
+          "ageCategory": "adult"
         }
       ]
     },
@@ -56,10 +81,24 @@
           "isGroup": true,
           "groupName": "Smith Family",
           "members": [
-            "Tom Smith",
-            "Sarah Smith",
-            "Tim Smith"
+            {
+              "name": "Tom Smith",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Sarah Smith",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Tim Smith",
+              "ageCategory": "teenager"
+            }
           ]
+        },
+        {
+          "name": "Bob Wilson",
+          "ageCategory": "adult",
+          "dietaryRestrictions": "Gluten-free"
         }
       ]
     },
