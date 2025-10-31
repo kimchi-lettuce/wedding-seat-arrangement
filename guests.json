@@ -1,0 +1,71 @@
+{
+  "guests": [
+    {
+      "name": "Bob Wilson"
+    },
+    {
+      "name": "Alice Johnson"
+    },
+    {
+      "name": "Charlie Brown"
+    },
+    {
+      "name": "Diana Prince"
+    },
+    {
+      "name": "Eve Martinez"
+    },
+    {
+      "name": "Frank Chen"
+    },
+    {
+      "isGroup": true,
+      "groupName": "Anderson Couple",
+      "members": [
+        "Mike Anderson",
+        "Lisa Anderson"
+      ]
+    },
+    {
+      "isGroup": true,
+      "groupName": "Garcia Family",
+      "members": [
+        "Carlos Garcia",
+        "Maria Garcia",
+        "Sofia Garcia",
+        "Lucas Garcia"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "name": "Table 1",
+      "guests": [
+        {
+          "name": "John Smith"
+        },
+        {
+          "name": "Jane Doe"
+        }
+      ]
+    },
+    {
+      "name": "Table 2",
+      "guests": [
+        {
+          "isGroup": true,
+          "groupName": "Smith Family",
+          "members": [
+            "Tom Smith",
+            "Sarah Smith",
+            "Tim Smith"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Table 3",
+      "guests": []
+    }
+  ]
+}
