@@ -2,10 +2,18 @@
 	<div :class="['guest-item', guest.isGroup ? 'group' : '']">
 		<span v-if="showOrder" class="order-number">{{ order }}</span>
 		<div class="guest-content">
-			<span class="guest-name">{{ displayName }}</span>
+			<div class="guest-name-row">
+				<span class="guest-name">{{ displayName }}</span>
+				<span v-if="!guest.isGroup && guest.ageCategory" :class="['age-badge', guest.ageCategory]">
+					{{ ageCategoryIcon(guest.ageCategory) }}
+				</span>
+			</div>
+			<div v-if="!guest.isGroup && guest.dietaryRestrictions" class="dietary-info">
+				🍽️ {{ guest.dietaryRestrictions }}
+			</div>
 			<div v-if="guest.isGroup && guest.members" class="group-members">
-				<span v-for="(member, idx) in guest.members" :key="idx" class="member-tag">
-					{{ member }}
+				<span v-for="(member, idx) in guest.members" :key="idx" :class="['member-tag', member.ageCategory]">
+					{{ formatMemberName(member) }}
 				</span>
 			</div>
 		</div>
@@ -34,6 +42,35 @@ const displayName = computed(() => {
 	}
 	return props.guest.name
 })
+
+/**
+ * Format member name with properties
+ */
+function formatMemberName(member) {
+	// Handle both old format (string) and new format (object)
+	if (typeof member === 'string') {
+		return member
+	}
+	
+	let name = member.name
+	if (member.ageCategory) {
+		name += ` ${ageCategoryIcon(member.ageCategory)}`
+	}
+	return name
+}
+
+/**
+ * Get icon/emoji for age category
+ */
+function ageCategoryIcon(category) {
+	const icons = {
+		adult: '👤',
+		teenager: '🧑',
+		child: '🧒',
+		baby: '👶'
+	}
+	return icons[category] || '👤'
+}
 </script>
 
 <style scoped>
@@ -71,9 +108,51 @@ const displayName = computed(() => {
 	min-width: 0;
 }
 
+.guest-name-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
 .guest-name {
 	font-weight: 500;
 	color: #333;
+	flex: 1;
+}
+
+.age-badge {
+	font-size: 16px;
+	padding: 2px 6px;
+	border-radius: 4px;
+	background: rgba(0, 0, 0, 0.05);
+	flex-shrink: 0;
+}
+
+.age-badge.adult {
+	background: #e3f2fd;
+}
+
+.age-badge.teenager {
+	background: #f3e5f5;
+}
+
+.age-badge.child {
+	background: #fff3e0;
+}
+
+.age-badge.baby {
+	background: #fce4ec;
+}
+
+.dietary-info {
+	font-size: 11px;
+	color: #666;
+	font-style: italic;
+	padding: 4px 8px;
+	background: #fff9c4;
+	border-radius: 4px;
+	display: inline-block;
+	align-self: flex-start;
 }
 
 .group-members {
@@ -90,6 +169,26 @@ const displayName = computed(() => {
 	border-radius: 12px;
 	color: #555;
 	white-space: nowrap;
+}
+
+.member-tag.adult {
+	background: rgba(33, 150, 243, 0.2);
+	color: #1565c0;
+}
+
+.member-tag.teenager {
+	background: rgba(156, 39, 176, 0.2);
+	color: #6a1b9a;
+}
+
+.member-tag.child {
+	background: rgba(255, 152, 0, 0.2);
+	color: #e65100;
+}
+
+.member-tag.baby {
+	background: rgba(233, 30, 99, 0.2);
+	color: #880e4f;
 }
 
 .order-number {

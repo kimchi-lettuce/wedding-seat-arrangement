@@ -6,13 +6,36 @@
  */
 
 /**
+ * Age category for a guest
+ */
+export type AgeCategory = 'adult' | 'teenager' | 'child' | 'baby'
+
+/**
  * An individual guest (not part of a group)
  */
 export interface IndividualGuest {
 	/** Guest's full name */
 	name: string
+	/** Age category: adult, teenager, child, or baby */
+	ageCategory?: AgeCategory
+	/** Optional dietary restrictions or notes */
+	dietaryRestrictions?: string
+	/** Optional custom notes about the guest */
+	notes?: string
 	/** Must be undefined or false for individual guests */
 	isGroup?: false
+}
+
+/**
+ * A member within a group (simplified structure)
+ */
+export interface GroupMember {
+	/** Member's full name */
+	name: string
+	/** Age category: adult, teenager, child, or baby */
+	ageCategory?: AgeCategory
+	/** Optional dietary restrictions or notes */
+	dietaryRestrictions?: string
 }
 
 /**
@@ -23,8 +46,10 @@ export interface GuestGroup {
 	isGroup: true
 	/** Name of the group (e.g., "Smith Family", "Anderson Couple") */
 	groupName: string
-	/** Array of member names in the group */
-	members: string[]
+	/** Array of members in the group with their properties */
+	members: GroupMember[]
+	/** Optional notes about the entire group */
+	notes?: string
 }
 
 /**
@@ -63,31 +88,35 @@ export interface GuestsData {
  * 
  * {
  *   "guests": [
- *     { "name": "John Smith" },
- *     { "name": "Jane Doe" },
+ *     { 
+ *       "name": "John Smith",
+ *       "ageCategory": "adult",
+ *       "dietaryRestrictions": "Vegetarian"
+ *     },
+ *     { 
+ *       "name": "Jane Doe",
+ *       "ageCategory": "adult"
+ *     },
  *     {
  *       "isGroup": true,
  *       "groupName": "Garcia Family",
- *       "members": ["Carlos Garcia", "Maria Garcia", "Sofia Garcia"]
+ *       "members": [
+ *         { "name": "Carlos Garcia", "ageCategory": "adult" },
+ *         { "name": "Maria Garcia", "ageCategory": "adult" },
+ *         { "name": "Sofia Garcia", "ageCategory": "child" },
+ *         { "name": "Baby Lucas", "ageCategory": "baby" }
+ *       ]
  *     }
  *   ],
  *   "tables": [
  *     {
  *       "name": "Table 1",
  *       "guests": [
- *         { "name": "Alice Johnson" },
- *         {
- *           "isGroup": true,
- *           "groupName": "Smith Family",
- *           "members": ["Tom Smith", "Sarah Smith"]
- *         }
+ *         { "name": "Alice Johnson", "ageCategory": "teenager" }
  *       ]
- *     },
- *     {
- *       "name": "Table 2",
- *       "guests": []
  *     }
  *   ]
  * }
+ */
  */
 
