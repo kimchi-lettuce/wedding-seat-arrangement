@@ -1,0 +1,264 @@
+Column1	Column2	Column3	Column4	Column6
+Tony	Xu	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OVWQxUagtQkckn89Rw6	
+Jessica	Liu	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OVWQxUagtQkckn89Rw6	
+Jesslyn	Khor	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OVWQxVHPTcLfanIMok6	
+William	Zeng	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OVWQxVHPTcLfanIMok6	
+Alec	Liu	‚ú® Ceremony, üéì High School, üçæ Reception		
+Anderson	Chan	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OVWQxWdUAHZnQQmkmgz	
+Kylie	Ma	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OVWQxWdUAHZnQQmkmgz	
+Jason	Wei	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OVWQxXJWKxqSEOivc8d	
+Anicca	Lee	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OVWQxXJWKxqSEOivc8d	
+Louie	Chen	‚ú® Ceremony, üéì High School, üçæ Reception		
+Oscar	Wu	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OVWQxZLJ5VokTPAnvcX	
+Lin Li	Wan	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OVWQxZLJ5VokTPAnvcX	
+Roy	Zheng	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OVWQx_hBB4TQnUZdscx	
+Jennifer	Cheng	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OVWQx_hBB4TQnUZdscx	
+Sonia	Yuan	‚ú® Ceremony, üéì High School, üçæ Reception		
+Sophie	Kwon	‚ú® Ceremony, üéì High School, üçæ Reception		
+Justin	Dinh	‚ú® Ceremony, üéì High School, üçæ Reception		
+Cyril	Ho	‚ú® Ceremony, üçæ Reception, uni		
+Karlon	Tse	‚ú® Ceremony, üçæ Reception, uni	76ab166d-1607-4197-b6e3-eac967439e7c-Karlon-Tse	
+Beth	Tse	‚ú® Ceremony, üçæ Reception, uni	76ab166d-1607-4197-b6e3-eac967439e7c-Karlon-Tse	
+Erica	Zhang	‚ú® Ceremony, üçæ Reception, Stella	Erica + Furman	
+Furman	Zhang	‚ú® Ceremony, üçæ Reception, Stella	Erica + Furman	
+Wesley	Zhang	‚ú® Ceremony, üëß Kids, üçæ Reception	Erica + Furman	
+Eugenia	Cheng	‚ú® Ceremony, üçæ Reception, Stella		
+Vonnie	Wong	‚ú® Ceremony, üçæ Reception, Stella	Vonnie + HoChi	
+Alfred	Ho	‚ú® Ceremony, üçæ Reception, Stella	Vonnie + HoChi	
+Celia	Au	‚ú® Ceremony, üçæ Reception, Stella	Celia + Sunny	
+Sunny	Lam	‚ú® Ceremony, üçæ Reception, Stella	Celia + Sunny	
+Jessika	Feng	‚ú® Ceremony, üçæ Reception	person-invitee-OWeDt3tkhECebgMwJfV	Vegetarian
+Sampson	Xie	‚ú® Ceremony, üéì High School, üçæ Reception	person-invitee-OWeDt3tkhECebgMwJfV	
+Fransisca	Rahardja	‚ú® Ceremony, üçæ Reception, Kinzey Family	76ab166d-1607-4197-b6e3-eac967439e7c-Fransisca-Rahardja	
+Kinzey	Rahardja	‚ú® Ceremony, üçæ Reception, Stella	person-invitee-OY6E5WDny2O0SqGhzt7-1760838941317	
+Stella	Li	‚ú® Ceremony, üçæ Reception, Stella	person-invitee-OY6E5WDny2O0SqGhzt7-1760838941317	
+Jacob	Yang	‚ú® Ceremony, üçæ Reception, Stella	Andy+Amelia	Allergic to peanuts, cashews, walnuts, pecans
+Hong Seng	Chua	‚ú® Ceremony, üçæ Reception, Stella	HongSeng+Ann+Rachel	
+Ann	Chua	‚ú® Ceremony, üçæ Reception, Stella	HongSeng+Ann+Rachel	
+Rachel	Chua	‚ú® Ceremony, üçæ Reception, Stella	HongSeng+Ann+Rachel	
+KinYuet	Yeung	‚ú® Ceremony, üçæ Reception, Stella	Stella's family	
+Wah Pun	Li	‚ú® Ceremony, üçæ Reception, Stella	Stella's family	
+Alex	Li	‚ú® Ceremony, üçæ Reception, Stella	Stella's family	
+Jonathan	Wong	‚ú® Ceremony, üçæ Reception, Stella		
+Kartin	Leung	‚ú® Ceremony, üçæ Reception, Stella		
+Natalie	Wong	‚ú® Ceremony, üçæ Reception, Stella		
+Eric	Yeung	‚ú® Ceremony, üçæ Reception, Stella	Uncle Eric	
+Angela	Kwan	‚ú® Ceremony, üçæ Reception, Stella	Uncle Eric	
+John	Zheng	‚ú® Ceremony, üçæ Reception, Stella	Jessie+Justin	
+Helena	Zheng	‚ú® Ceremony, üçæ Reception, Stella	Jessie+Justin	Gluten free Lactose free 
+Jennifer	Wong	‚ú® Ceremony, üçæ Reception, Stella		
+Amber	Wu	‚ú® Ceremony, üçæ Reception, Stella		
+David	Tang	‚ú® Ceremony, üçæ Reception, Stella		
+Vanessa	Yip	‚ú® Ceremony, üçæ Reception, Stella	Van+Dan	
+Daniel	Yip	‚ú® Ceremony, üçæ Reception, Stella	Van+Dan	
+Davin	Alima	‚ú® Ceremony, üçæ Reception, Stella	Dav+Sharon	No Seafood
+Sharon	Alima	‚ú® Ceremony, üçæ Reception, Stella	Dav+Sharon	
+Dylan	Alima	‚ú® Ceremony, üçæ Reception, Stella		
+Elizabeth	Lau	‚ú® Ceremony, üçæ Reception, Stella		
+Benjamin	Yang	‚ú® Ceremony, üçæ Reception, Stella	Ben+Steph	
+Stephanie	Yang	‚ú® Ceremony, üçæ Reception, Stella	Ben+Steph	
+Debbie	Tsang	‚ú® Ceremony, üçæ Reception, Stella		
+Josh	Leung	‚ú® Ceremony, üçæ Reception, Stella		
+Andrew	Kouch	‚ú® Ceremony, üçæ Reception, Stella		
+Miu	Wong	‚ú® Ceremony, üçæ Reception, Stella		
+Ernest	Chiang	‚ú® Ceremony, üçæ Reception, Stella	Ernest	
+Carmen	Chiang	‚ú® Ceremony, üçæ Reception, Stella	Ernest	
+Joanna	Law	‚ú® Ceremony, üçæ Reception, Stella		
+Nathan	Chang	‚ú® Ceremony, üçæ Reception, Stella	Nathan+Josephine	
+Josephine	Chang	‚ú® Ceremony, üçæ Reception, Stella	Nathan+Josephine	
+Nathan	Muse	‚ú® Ceremony, üçæ Reception, Stella	MuseFamily	
+Kristin	Muse	‚ú® Ceremony, üçæ Reception, Stella	MuseFamily	
+Elizabeth	Wang	‚ú® Ceremony, üçæ Reception, Stella	LiznJohn	
+John	Wang	‚ú® Ceremony, üçæ Reception, Stella	LiznJohn	
+Maisie	Wang	‚ú® Ceremony, üçæ Reception, Stella, üëº Baby	LiznJohn	
+Sydney	Yin	‚ú® Ceremony, üçæ Reception, Stella	Nini	
+Kenny	Yin	‚ú® Ceremony, üçæ Reception, Stella	Nini	
+Jennifer	Fang	‚ú® Ceremony, üçæ Reception, Stella	Jen+Victor	
+Victor	Fang	‚ú® Ceremony, üçæ Reception, Stella	Jen+Victor	
+Annie	Wong	‚ú® Ceremony, üçæ Reception, Stella	Annie+Wonson	
+Wonson	Lai	‚ú® Ceremony, üçæ Reception, Stella	Annie+Wonson	
+Jasmine	Yang	‚ú® Ceremony, üçæ Reception, Stella	Morning	
+Morning	Yang	‚ú® Ceremony, üçæ Reception, Stella	Morning	
+Cindy	Lu	‚ú® Ceremony, üçæ Reception, Stella	Cindy+Ed	
+Edward	Lu	‚ú® Ceremony, üçæ Reception, Stella	Cindy+Ed	
+Lillian	Ng	‚ú® Ceremony, üçæ Reception, Stella	Lillian+Alex	
+Alex	Ng	‚ú® Ceremony, üçæ Reception, Stella	Lillian+Alex	
+Elizabeth	Liaw	‚ú® Ceremony, üçæ Reception, Stella	LizLiaw	
+Emily	Liaw	‚ú® Ceremony, üçæ Reception, Stella	EmLiaw	
+Lisa	Lee	‚ú® Ceremony, üçæ Reception, Stella	person-invitee-OY6E5x5FaGCgmB2UhnB	Dairy free
+Kevin	Lee	‚ú® Ceremony, üçæ Reception, Stella	person-invitee-OY6E5x5FaGCgmB2UhnB	
+Hien	Lee	‚ú® Ceremony, üçæ Reception, Stella	Hien	
+David	Lee	‚ú® Ceremony, üçæ Reception, Stella	Hien	
+James	Lee	‚ú® Ceremony, üçæ Reception, Stella	Hien	Peanuts and shellfish but okay if other people eat it around me so its chill
+Victoria	Cheng	‚ú® Ceremony, üçæ Reception, Stella	Vicko	
+Jason	Lee	‚ú® Ceremony, üçæ Reception, Stella	JasonLee	
+Lesley	Lee	‚ú® Ceremony, üçæ Reception, Stella	JasonLee	
+Teresa	Chen	‚ú® Ceremony, üçæ Reception, Stella	Teresa+Josh	
+Josh	Chen	‚ú® Ceremony, üçæ Reception, Stella	Teresa+Josh	
+Joanne	Lim	‚ú® Ceremony, üçæ Reception, Stella		
+Michella	Kay	‚ú® Ceremony, üçæ Reception, Stella		
+Sarah	Kouch	‚ú® Ceremony, üçæ Reception, Stella	Sarah+nick	
+Nicolas	Huang	‚ú® Ceremony, üçæ Reception, Stella	Sarah+nick	
+Andrew	Chua	‚ú® Ceremony, üçæ Reception, Stella	Andrew+Happy	
+Happy	Chua	‚ú® Ceremony, üçæ Reception, Stella	Andrew+Happy	
+Rachel	Huang	‚ú® Ceremony, üçæ Reception, Stella		
+Fiona	Kouch	‚ú® Ceremony, üçæ Reception, Stella	Fiona+Wei	
+George	Zhuang	‚ú® Ceremony, üçæ Reception, Stella	Fiona+Wei	
+Steines	Punithan	‚ú® Ceremony, üçæ Reception, Stella	Steines	
+Marco	Chung	‚ú® Ceremony, üçæ Reception, kinzey	Marco+Jenny	
+Jenny	Chung	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception	Marco+Jenny	Lactose Intolerant
+Kylie	Ho	‚ú® Ceremony, üçæ Reception, kinzey	Kylie+Daniel	Seafood! 
+Marco	Chan	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		
+Jefferson	Liauw	‚ú® Ceremony, üçæ Reception, kinzey		
+Evan	Lee	‚ú® Ceremony, üçæ Reception, kinzey		
+Carmen	Nguyen	‚ú® Ceremony, üçæ Reception, kinzey		
+Richard	Lee	‚ú® Ceremony, üçæ Reception, kinzey	person-invitee-OZRpQaNgTjtGup37MN7	Nut allergy
+Winnie	Xu	‚ú® Ceremony, üçæ Reception	person-invitee-OZRpQaNgTjtGup37MN7	
+Vitou	Seng	‚ú® Ceremony, üçæ Reception, kinzey		
+Ian	Wu	‚ú® Ceremony, üçæ Reception, kinzey	Ian+Winnie	
+Winnie	Wu	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception	Ian+Winnie	
+Kenny	Zhou	‚ú® Ceremony, üçæ Reception, kinzey		
+Wilson	Leung	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		
+Erwin	Kiwing	‚ú® Ceremony, üçæ Reception, kinzey	Erwin+Cecilia	
+Kai	Huang	‚ú® Ceremony, üçæ Reception, kinzey	Kai+Lena	
+Lena	Huang	‚ú® Ceremony, üçæ Reception, kinzey	Kai+Lena	Can't eat raw food :(
+Ying	Zhang	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		No sugar or carbs
+Edward	Robertson	‚ú® Ceremony, üçæ Reception, kinzey	Ed+Mel	
+Melody	Cheung	‚ú® Ceremony, üçæ Reception, kinzey	Ed+Mel	
+Justin	Ahyong	‚ú® Ceremony, üçæ Reception, kinzey		
+Ian	Robertson	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception	Ian+Sophina	
+Sophina	Read	‚ú® Ceremony, üçæ Reception, kinzey	Ian+Sophina	seafood
+Justin	Chow	‚ú® Ceremony, üçæ Reception, kinzey		
+Nathanael	Thie	‚ú® Ceremony, üçæ Reception, kinzey		
+Swinson	Zhang	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		
+Vincent	Chen	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception	Vincent+Lina	
+Lina	Lin	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception	Vincent+Lina	
+Joseph	Day	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		Peanuts
+Jaffe	Chiu	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception	Jaffe+Carol	
+Carol	Chiu	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception	Jaffe+Carol	No coriander please
+Stephanie	Wu	‚ú® Ceremony, üçæ Reception, kinzey		
+Angus	Wong	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		
+Alan	Lam	‚ú® Ceremony, üçæ Reception, kinzey	Alan+Gloria	
+Glorya	Lam	‚ú® Ceremony, üçæ Reception, kinzey	Alan+Gloria	
+Parker	Zhu	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		No ginger no broad beans 
+Phoebe	Tao	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		
+Grace	Chen	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		
+Jason	He	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		
+Nathan	Chen	‚ú® Ceremony, üçæ Reception, kinzey		
+Jason	Jung	‚ú® Ceremony, üçæ Reception, kinzey		
+William	Cheng	‚ú® Ceremony, üçæ Reception, kinzey		
+Daniel	Chin	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		
+Dickson	Lam	‚ú® Ceremony, üçæ Reception, kinzey		
+Jenny	Tien	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		
+James	Zhang	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception	James+Angie	
+Angie	Zhang	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception	James+Angie	
+Peter	Chen	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		
+Fiona	Lam	‚ú® Ceremony, üçæ Reception, kinzey, __ Reception		
+Annie	Zhang	‚ú® Ceremony, üçæ Reception, kinzey		
+Carl	Tong	‚ú® Ceremony, üçæ Reception, kinzey	Carl+Celeste	
+Celeste	Leong	‚ú® Ceremony, üçæ Reception, kinzey	Carl+Celeste	No seaweed, kombu, iodised salt.
+Howard	Law	‚ú® Ceremony, üçæ Reception, kinzey	LawFamily	
+Moana	Higham	‚ú® Ceremony, üçæ Reception, kinzey	person-invitee-OZfEommLEEgfADMZL6B	
+Dabin	Haam	‚ú® Ceremony, üçæ Reception, kinzey	person-invitee-OZfEommLEEgfADMZL6B	
+Dinh	Chau	‚ú® Ceremony, üçæ Reception, Kinzey Family	Dinh+Vinh	
+Vien	Ho	‚ú® Ceremony, üçæ Reception, Kinzey Family	Dinh+Vinh	
+Anna	Ho	‚ú® Ceremony, üçæ Reception, kinzey2		
+Teresa	Ho	‚ú® Ceremony, üçæ Reception, kinzey2		Peanut allergy.
+Djadjang	Mihardja	‚ú® Ceremony, üçæ Reception, Kinzey Family	Dajadjang+Harteti	
+Harteti	Naswan	‚ú® Ceremony, üçæ Reception, Kinzey Family	Dajadjang+Harteti	
+David	Lee	‚ú® Ceremony, üçæ Reception, Kinzey Family	David+Cindy	
+Cindy	Wong	‚ú® Ceremony, üçæ Reception, Kinzey Family	David+Cindy	
+Chelsea	Lee	‚ú® Ceremony, üëß Kids, üçæ Reception, Kinzey Family	David+Cindy	
+Lili	Budianto	‚ú® Ceremony, üçæ Reception, Kinzey Family	Lili+Kosmardi	
+Kosmardi	Winarso	‚ú® Ceremony, üçæ Reception, Kinzey Family	Lili+Kosmardi	
+Fenny	Mintarja	‚ú® Ceremony, üçæ Reception, Kinzey Family	Fenny+Sanusi	1 glutten free
+Sanusi	Tandy	‚ú® Ceremony, üçæ Reception, Kinzey Family	Fenny+Sanusi	
+Nelson	Chin	‚ú® Ceremony, üçæ Reception, Kinzey Family	Nelson+Sandy	
+Sandy	Hariman	‚ú® Ceremony, üçæ Reception, Kinzey Family	Nelson+Sandy	
+Eddie	Lek	‚ú® Ceremony, üçæ Reception, Kinzey Family	76ab166d-1607-4197-b6e3-eac967439e7c-Eddie-Lek	
+Helen	Lek	‚ú® Ceremony, üçæ Reception, Kinzey Family	76ab166d-1607-4197-b6e3-eac967439e7c-Eddie-Lek	
+Linda	Alimansyah	‚ú® Ceremony, üçæ Reception, Kinzey Family	Linda+Bernard	
+Bernard	Fam	‚ú® Ceremony, üçæ Reception, Kinzey Family	Linda+Bernard	
+Eva	Fam	‚ú® Ceremony, üçæ Reception, Kinzey Family, üë¶ teenager	Linda+Bernard	
+Phoebe	Fam	‚ú® Ceremony, üçæ Reception, Kinzey Family, üë¶ teenager	Linda+Bernard	
+Shianti	Tandiana	‚ú® Ceremony, üçæ Reception, Kinzey Family	Linda+Bernard	
+Hermansyah	Tjay	‚ú® Ceremony, üçæ Reception, Kinzey Family	Linda+Bernard	
+Ho Jun	Tang	‚ú® Ceremony, üçæ Reception		
+Ben	Delaney	‚ú® Ceremony, üçæ Reception		
+Adrian	Brossard	‚ú® Ceremony, üçæ Reception		
+Vanessa	Zhao	‚ú® Ceremony, üçæ Reception		
+Yanni	Tjay	‚ú® Ceremony, üçæ Reception, Kinzey Family	Sheren+parents	
+Armin	Mursid	‚ú® Ceremony, üçæ Reception, Kinzey Family	Sheren+parents	
+Sheren	Mursid	‚ú® Ceremony, üçæ Reception, Kinzey Family	Sheren+parents	
+Henry	Morton	‚ú® Ceremony, üçæ Reception		
+Jason	Alimansyah	‚ú® Ceremony, üçæ Reception, Kinzey Family	Jason+Nikki	
+Nikki	Mandini	‚ú® Ceremony, üçæ Reception, Kinzey Family	Jason+Nikki	
+Mutiara	Dewi	‚ú® Ceremony, üçæ Reception	Jason+Nikki	
+Cindy	Setiawan	‚ú® Ceremony, üçæ Reception, Kinzey Family	Cindy+Denny	
+Denny	Watihenu	‚ú® Ceremony, üçæ Reception, Kinzey Family	Cindy+Denny	
+Vincent	Watihenu	‚ú® Ceremony, üçæ Reception, Kinzey Family, üë¶ teenager	Cindy+Denny	
+Denzel	Watihenu	‚ú® Ceremony, üçæ Reception, Kinzey Family, üë¶ teenager	Cindy+Denny	
+Marsha	Mursid	‚ú® Ceremony, üçæ Reception, kinzey2	Suwito-fam	
+Daniel	Suwito	‚ú® Ceremony, üçæ Reception, kinzey2, üëº Baby	Suwito-fam	
+Evelyn	Suwito	‚ú® Ceremony, üçæ Reception, kinzey2	Suwito-fam	
+Dylan	Suwito	‚ú® Ceremony, üçæ Reception, kinzey2	Suwito-fam	
+Ke Ni	Alimansyah	‚ú® Ceremony, üçæ Reception, Kinzey Family		
+Martin	Limyadi	‚ú® Ceremony, üçæ Reception, Kinzey Family	Martin+Yulita	
+Yulita	Limyadi	‚ú® Ceremony, üçæ Reception, Kinzey Family	Martin+Yulita	
+Isco	Limyadi	‚ú® Ceremony, üëß Kids, üçæ Reception, Kinzey Family	Martin+Yulita	
+Franco	Limyadi	‚ú® Ceremony, üëß Kids, üçæ Reception, Kinzey Family	Martin+Yulita	
+Maureen	Mursid	‚ú® Ceremony, üçæ Reception, Kinzey Family	Tom+Maureen	
+Thomas	Wong	‚ú® Ceremony, üçæ Reception, Kinzey Family	Tom+Maureen	
+Lucas	Wong	‚ú® Ceremony, üëß Kids, üçæ Reception, Kinzey Family	Tom+Maureen	
+Marcus	Wong	‚ú® Ceremony, üëß Kids, üçæ Reception, Kinzey Family	Tom+Maureen	
+Meilina	Limyadi	‚ú® Ceremony, üçæ Reception, Kinzey Family	Meilina+Anton	
+Lisa	Setiawan	‚ú® Ceremony, üçæ Reception, Kinzey Family	Meilina+Anton	
+Dicky	Limyadi	‚ú® Ceremony, üçæ Reception, Kinzey Family	Dicky+Ranti	
+Ranti	Limyadi	‚ú® Ceremony, üçæ Reception, Kinzey Family	Dicky+Ranti	
+Chloe	Limyadi	‚ú® Ceremony, üçæ Reception, Kinzey Family, üë¶ teenager	Dicky+Ranti	Allergic to all types of nuts, chestnuts, cumin.
+Kellan	Limyadi	‚ú® Ceremony, üçæ Reception, Kinzey Family, üë¶ teenager	Dicky+Ranti	
+Flynn	Limyadi	‚ú® Ceremony, üëß Kids, üçæ Reception, Kinzey Family	Dicky+Ranti	
+Fie Lan	Jauw	‚ú® Ceremony, üçæ Reception, Kinzey Family	Samuel+Agnes	
+Agnes	Alimansjah	‚ú® Ceremony, üçæ Reception, Kinzey Family	Samuel+Agnes	
+Samuel	Lin	‚ú® Ceremony, üçæ Reception, Kinzey Family	Samuel+Agnes	
+Yanty	Sujono	‚ú® Ceremony, üçæ Reception, Kinzey Family	yiyeye+danny	
+Melvin	Hariman	‚ú® Ceremony, üçæ Reception, Kinzey Family	yiyeye+danny	
+Ryan	Hariman	‚ú® Ceremony, üçæ Reception, Kinzey Family	yiyeye+danny	
+Alison	Hariman	‚ú® Ceremony, üçæ Reception, Kinzey Family	yiyeye+danny	
+Samuel	Lee	‚ú® Ceremony, üçæ Reception, Kinzey Family	Samuel+Elena	
+Elena	Loh	‚ú® Ceremony, üçæ Reception, Kinzey Family	Samuel+Elena	
+David	Lee	‚ú® Ceremony, üçæ Reception, üëº Baby, Kinzey Family	Samuel+Elena	
+Frieska	Hermansjah	‚ú® Ceremony, üçæ Reception, Kinzey Family	pipik	
+Riley	Chandra	‚ú® Ceremony, üëß Kids, üçæ Reception, Kinzey Family	pipik	
+Natasha	Chandra	‚ú® Ceremony, üëß Kids, üçæ Reception, Kinzey Family	pipik	
+Charina	Hermansjah	‚ú® Ceremony, üçæ Reception, Kinzey Family	Yayi	
+Charlize	Tran	‚ú® Ceremony, üëß Kids, üçæ Reception, Kinzey Family	Yayi	
+Dominique	Tran	‚ú® Ceremony, üëß Kids, üçæ Reception, Kinzey Family	Yayi	
+Sunarto	Rahardja	‚ú® Ceremony, üçæ Reception, Kinzey Family	sisu-fam	
+Yin Ling	Lai	‚ú® Ceremony, üçæ Reception, Kinzey Family	sisu-fam	
+Calista	Rahardja	‚ú® Ceremony, üçæ Reception, Kinzey Family	sisu-fam	
+Eugenius	Teng	‚ú® Ceremony, üçæ Reception, Kinzey Family	sisu-fam	
+Shania	Rahardja	‚ú® Ceremony, üçæ Reception, Kinzey Family	sisu-fam	
+Chloe	Rahardja	‚ú® Ceremony, üçæ Reception, Kinzey Family	sisu-fam	
+Surya	Rahardja	‚ú® Ceremony, üçæ Reception, Kinzey Family	sisu-fam	
+Kasarina	Sujono	‚ú® Ceremony, üçæ Reception, Kinzey Family	sisu-fam	
+Edy	Rahardja	‚ú® Ceremony, üçæ Reception, Kinzey Family	xiaoshu-fam	
+Kiat Hui	Rahardja	‚ú® Ceremony, üçæ Reception, Kinzey Family	xiaoshu-fam	
+Elgin	Rahardja	‚ú® Ceremony, üçæ Reception, Kinzey Family, üë¶ teenager	xiaoshu-fam	
+Kiran	Rahardja	‚ú® Ceremony, üçæ Reception, Kinzey Family, üë¶ teenager	xiaoshu-fam	
+Untung	Rahardja	‚ú® Ceremony, üçæ Reception, Kinzey Family	ahpe-fam	
+Ai Ni	Rahardja	‚ú® Ceremony, üçæ Reception, Kinzey Family	ahpe-fam	
+Reymund	Rahardja	‚ú® Ceremony, üëß Kids, üçæ Reception, Kinzey Family	ahpe-fam	
+Kaelyn	Tang	‚ú® Ceremony, üçæ Reception	76ab166d-1607-4197-b6e3-eac967439e7c-Kaelyn-Tang	
+Timothy	Tang	‚ú® Ceremony, üçæ Reception	76ab166d-1607-4197-b6e3-eac967439e7c-Kaelyn-Tang	
+Krystal	Rahardja	‚ú® Ceremony, üçæ Reception	76ab166d-1607-4197-b6e3-eac967439e7c-Krystal-Rahardja	
+Shane	Chen	‚ú® Ceremony, üçæ Reception	76ab166d-1607-4197-b6e3-eac967439e7c-Krystal-Rahardja	
+Christine	Rahardja	‚ú® Ceremony, üçæ Reception	76ab166d-1607-4197-b6e3-eac967439e7c-Christine-Rahardja	
+Cheryto	Rahardja	‚ú® Ceremony, üçæ Reception	76ab166d-1607-4197-b6e3-eac967439e7c-Christine-Rahardja	
+Leo	Ng Hrsnya	‚ú® Ceremony, üçæ Reception		
+Samuel	Tang	‚ú® Ceremony, üçæ Reception	76ab166d-1607-4197-b6e3-eac967439e7c-Samuel-Tang	
+Hannah	Tang	‚ú® Ceremony, üçæ Reception	76ab166d-1607-4197-b6e3-eac967439e7c-Samuel-Tang	
+Marliana	Yosepha	‚ú® Ceremony, üçæ Reception	76ab166d-1607-4197-b6e3-eac967439e7c-Marliana-Yosepha	
+Hanrimpandey	Yoseph	‚ú® Ceremony, üçæ Reception	76ab166d-1607-4197-b6e3-eac967439e7c-Marliana-Yosepha	
+Shir Tyng	Teng	‚ú® Ceremony, üçæ Reception	76ab166d-1607-4197-b6e3-eac967439e7c-Marliana-Yosepha	
+Marvin	Yang	‚ú® Ceremony, üëß Kids, üçæ Reception	76ab166d-1607-4197-b6e3-eac967439e7c-Marliana-Yosepha	
