@@ -1,3 +1,5 @@
+import type { AgeCategory } from '../types'
+
 export const parsedGuests: ParsedGuest[] = [
   { name: 'Tony Xu', category: 'High School', ageCategory: 'adult', groupKey: 'Tony+Jessica', },
   { name: 'Jessica Liu', category: 'High School', ageCategory: 'adult', groupKey: 'Tony+Jessica', },
@@ -264,10 +266,15 @@ export const parsedGuests: ParsedGuest[] = [
   { name: 'Marvin Yang', category: 'Kids', ageCategory: 'child', groupKey: 'Marliana+Hanrimpandey+Shir Tyng+Marvin', }
 ]
 
-interface ParsedGuest {
-  name: string
-  category?: string
-  ageCategory: 'adult' | 'teenager' | 'child' | 'baby'
-  groupKey?: string
-  dietaryRestrictions?: string
+/**
+ * Intermediate parsed format - will be transformed to Guest format for guests.json
+ */
+export interface ParsedGuest {
+	name: string
+	/** Category from the original tags (e.g., "High School", "Stella", "kinzey") */
+	category?: string
+	ageCategory: AgeCategory
+	/** Guests with the same groupKey will be combined into a GuestGroup */
+	groupKey?: string
+	dietaryRestrictions?: string
 }
