@@ -40,9 +40,18 @@
 				<GuestItem 
 					:guest="element"
 					:order="isGuestPool ? null : guestIndex + 1"
+					@reorder-members="openReorderModal(element)"
 				/>
 			</template>
 		</draggable>
+
+		<!-- Reorder Members Modal -->
+		<ReorderMembersModal
+			v-model="showReorderModal"
+			:group-name="selectedGuest?.groupName || ''"
+			:members="selectedGuest?.members || []"
+			@save="handleReorderSave"
+		/>
 	</div>
 </template>
 
@@ -50,6 +59,7 @@
 import { computed, ref } from 'vue'
 import draggable from 'vuedraggable'
 import GuestItem from './GuestItem.vue'
+import ReorderMembersModal from './ReorderMembersModal.vue'
 
 const props = defineProps({
 	table: {
@@ -65,6 +75,8 @@ const props = defineProps({
 const emit = defineEmits(['remove', 'update:guests', 'update:name'])
 
 const searchQuery = ref('')
+const showReorderModal = ref(false)
+const selectedGuest = ref(null)
 
 const tableName = computed({
 	get() {
@@ -154,6 +166,34 @@ function handleUpdate(updatedList) {
 	)
 	
 	emit('update:guests', newFullList)
+}
+
+/**
+ * Open reorder modal for a guest group
+ */
+function openReorderModal(guest) {
+	selectedGuest.value = guest
+	showReorderModal.value = true
+}
+
+/**
+ * Handle saving reordered members
+ */
+function handleReorderSave(reorderedMembers) {
+	if (!selectedGuest.value) return
+	
+	// Update the guest's members with the new order
+	const updatedGuests = props.table.guests.map(guest => {
+		if (guest.id === selectedGuest.value.id) {
+			return {
+				...guest,
+				members: reorderedMembers
+			}
+		}
+		return guest
+	})
+	
+	emit('update:guests', updatedGuests)
 }
 </script>
 

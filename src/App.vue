@@ -27,22 +27,71 @@
 					<span class="age-icon">👤</span>
 					<span class="age-label">Adults</span>
 					<span class="age-count">{{ ageCategoryCounts.adult }}</span>
+					<span class="price-input-wrapper">
+						<span class="price-prefix">$</span>
+						<input 
+							type="number" 
+							v-model.number="pricePerCategory.adult"
+							class="price-input"
+							placeholder="0"
+							min="0"
+							step="0.01"
+						/>
+					</span>
 				</div>
 				<div class="age-stat">
 					<span class="age-icon">🧑</span>
 					<span class="age-label">Teenagers</span>
 					<span class="age-count">{{ ageCategoryCounts.teenager }}</span>
+					<span class="price-input-wrapper">
+						<span class="price-prefix">$</span>
+						<input 
+							type="number" 
+							v-model.number="pricePerCategory.teenager"
+							class="price-input"
+							placeholder="0"
+							min="0"
+							step="0.01"
+						/>
+					</span>
 				</div>
 				<div class="age-stat">
 					<span class="age-icon">🧒</span>
 					<span class="age-label">Children</span>
 					<span class="age-count">{{ ageCategoryCounts.child }}</span>
+					<span class="price-input-wrapper">
+						<span class="price-prefix">$</span>
+						<input 
+							type="number" 
+							v-model.number="pricePerCategory.child"
+							class="price-input"
+							placeholder="0"
+							min="0"
+							step="0.01"
+						/>
+					</span>
 				</div>
 				<div class="age-stat">
 					<span class="age-icon">👶</span>
 					<span class="age-label">Babies</span>
 					<span class="age-count">{{ ageCategoryCounts.baby }}</span>
+					<span class="price-input-wrapper">
+						<span class="price-prefix">$</span>
+						<input 
+							type="number" 
+							v-model.number="pricePerCategory.baby"
+							class="price-input"
+							placeholder="0"
+							min="0"
+							step="0.01"
+						/>
+					</span>
 				</div>
+			</div>
+
+			<div class="total-price-section">
+				<div class="total-price-label">Total Estimated Cost:</div>
+				<div class="total-price-amount">${{ totalPrice.toFixed(2) }}</div>
 			</div>
 
 			<div class="controls">
@@ -89,6 +138,12 @@ const tables = ref([])
 const isConnected = ref(false)
 const currentView = ref('arrangement')
 const expectedGuestCount = ref(null)
+const pricePerCategory = ref({
+	adult: 0,
+	teenager: 0,
+	child: 0,
+	baby: 0
+})
 let nextGuestId = 1
 let nextTableId = 1
 let socket = null
@@ -149,6 +204,18 @@ const guestCountMismatch = computed(() => {
 		return false
 	}
 	return actualGuestCount.value !== expectedGuestCount.value
+})
+
+/**
+ * Calculate total price based on counts and prices
+ */
+const totalPrice = computed(() => {
+	return (
+		ageCategoryCounts.value.adult * (pricePerCategory.value.adult || 0) +
+		ageCategoryCounts.value.teenager * (pricePerCategory.value.teenager || 0) +
+		ageCategoryCounts.value.child * (pricePerCategory.value.child || 0) +
+		ageCategoryCounts.value.baby * (pricePerCategory.value.baby || 0)
+	)
 })
 
 /**
@@ -505,6 +572,7 @@ h1 {
 	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 	flex: 1;
 	justify-content: center;
+	flex-wrap: wrap;
 }
 
 .age-icon {
@@ -522,6 +590,70 @@ h1 {
 	font-weight: 700;
 	color: #2196F3;
 	margin-left: auto;
+}
+
+.price-input-wrapper {
+	display: flex;
+	align-items: center;
+	gap: 2px;
+	background: #f5f5f5;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	padding: 4px 8px;
+	margin-left: 8px;
+}
+
+.price-prefix {
+	font-size: 12px;
+	color: #666;
+	font-weight: 500;
+}
+
+.price-input {
+	width: 70px;
+	border: none;
+	background: transparent;
+	font-size: 13px;
+	font-weight: 600;
+	color: #333;
+	outline: none;
+	padding: 2px;
+}
+
+.price-input::-webkit-inner-spin-button,
+.price-input::-webkit-outer-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+}
+
+.price-input[type=number] {
+	-moz-appearance: textfield;
+}
+
+.total-price-section {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 16px 20px;
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	border-radius: 8px;
+	margin-bottom: 15px;
+	box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.total-price-label {
+	font-size: 16px;
+	color: white;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+.total-price-amount {
+	font-size: 28px;
+	font-weight: 800;
+	color: white;
+	text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
 .controls {

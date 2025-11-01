@@ -4,6 +4,14 @@
 		<div class="guest-content">
 			<div class="guest-name-row">
 				<span class="guest-name">{{ displayName }}</span>
+				<button 
+					v-if="guest.isGroup && guest.members && guest.members.length > 1" 
+					class="reorder-btn"
+					@click.stop="$emit('reorder-members')"
+					title="Reorder members"
+				>
+					⇅
+				</button>
 				<span v-if="!guest.isGroup && guest.ageCategory" :class="['age-badge', guest.ageCategory]">
 					{{ ageCategoryIcon(guest.ageCategory) }}
 				</span>
@@ -123,6 +131,24 @@ function ageCategoryIcon(category) {
 	font-weight: 500;
 	color: #333;
 	flex: 1;
+}
+
+.reorder-btn {
+	background: #2196F3;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	padding: 4px 8px;
+	font-size: 16px;
+	cursor: pointer;
+	transition: all 0.2s;
+	flex-shrink: 0;
+	line-height: 1;
+}
+
+.reorder-btn:hover {
+	background: #1976D2;
+	transform: scale(1.1);
 }
 
 .age-badge {
