@@ -1,31 +1,50 @@
 <template>
 	<div id="app">
 		<header>
-			<h1>Wedding Seating Arrangement</h1>
-			<div class="connection-status" :class="{ connected: isConnected, disconnected: !isConnected }">
-				<span class="status-icon">{{ isConnected ? '🟢' : '🔴' }}</span>
-				<span class="status-text">{{ isConnected ? 'Connected' : 'Disconnected' }}</span>
-			</div>
-			<div class="guest-count-tracker">
-				<label class="count-label">
-					Expected Guests:
-					<input 
-						:value="expectedGuestCount || '—'"
-						type="text"
-						class="count-input"
-						disabled
-					/>
-				</label>
-				<div class="count-display">
-					<span>Actual: <strong :class="{ 'count-mismatch': guestCountMismatch }">{{ actualGuestCount }}</strong></span>
-					<span v-if="guestCountMismatch" class="mismatch-warning">
-						⚠️ {{ actualGuestCount - expectedGuestCount > 0 ? '+' : '' }}{{ actualGuestCount - expectedGuestCount }}
-					</span>
+			<div class="header-top">
+				<h1>Wedding Seating Arrangement</h1>
+				<div class="header-meta">
+					<div class="connection-status" :class="{ connected: isConnected, disconnected: !isConnected }">
+						{{ isConnected ? '🟢' : '🔴' }}
+					</div>
+					<div class="guest-count-compact">
+						<span class="count-item">
+							Expected: <strong>{{ expectedGuestCount || '—' }}</strong>
+						</span>
+						<span class="count-divider">|</span>
+						<span class="count-item">
+							Actual: <strong :class="{ 'count-mismatch': guestCountMismatch }">{{ actualGuestCount }}</strong>
+						</span>
+						<span v-if="guestCountMismatch" class="mismatch-badge">
+							⚠️ {{ actualGuestCount - expectedGuestCount > 0 ? '+' : '' }}{{ actualGuestCount - expectedGuestCount }}
+						</span>
+					</div>
 				</div>
 			</div>
-			<div class="info-message">
-				💡 <strong>Edit guests.json file directly</strong> - Changes sync automatically via WebSocket!
+
+			<div class="age-breakdown">
+				<div class="age-stat">
+					<span class="age-icon">👤</span>
+					<span class="age-label">Adults</span>
+					<span class="age-count">{{ ageCategoryCounts.adult }}</span>
+				</div>
+				<div class="age-stat">
+					<span class="age-icon">🧑</span>
+					<span class="age-label">Teenagers</span>
+					<span class="age-count">{{ ageCategoryCounts.teenager }}</span>
+				</div>
+				<div class="age-stat">
+					<span class="age-icon">🧒</span>
+					<span class="age-label">Children</span>
+					<span class="age-count">{{ ageCategoryCounts.child }}</span>
+				</div>
+				<div class="age-stat">
+					<span class="age-icon">👶</span>
+					<span class="age-label">Babies</span>
+					<span class="age-count">{{ ageCategoryCounts.baby }}</span>
+				</div>
 			</div>
+
 			<div class="controls">
 				<button @click="currentView = 'arrangement'" :class="{ active: currentView === 'arrangement' }">
 					📋 Arrangement
@@ -90,6 +109,36 @@ const actualGuestCount = computed(() => {
 			return count + 1
 		}, 0)
 	}, 0)
+})
+
+/**
+ * Calculate counts by age category
+ */
+const ageCategoryCounts = computed(() => {
+	const counts = {
+		adult: 0,
+		teenager: 0,
+		child: 0,
+		baby: 0
+	}
+
+	tables.value.forEach(table => {
+		table.guests.forEach(guest => {
+			if (guest.isGroup && guest.members) {
+				// Count each member in the group
+				guest.members.forEach(member => {
+					const category = member.ageCategory || 'adult'
+					counts[category]++
+				})
+			} else {
+				// Count individual guest
+				const category = guest.ageCategory || 'adult'
+				counts[category]++
+			}
+		})
+	})
+
+	return counts
 })
 
 /**
@@ -354,114 +403,125 @@ header {
 	margin-bottom: 20px;
 }
 
-h1 {
-	margin-bottom: 15px;
-	color: #333;
-}
-
-.connection-status {
-	display: flex;
-	align-items: center;
-	gap: 10px;
-	padding: 10px 15px;
-	border-radius: 6px;
-	margin-bottom: 10px;
-	border: 1px solid;
-}
-
-.connection-status.connected {
-	background: #e8f5e9;
-	border-color: #4CAF50;
-}
-
-.connection-status.disconnected {
-	background: #ffebee;
-	border-color: #f44336;
-}
-
-.status-icon {
-	font-size: 16px;
-}
-
-.status-text {
-	font-weight: 600;
-	color: #333;
-	font-size: 14px;
-}
-
-.guest-count-tracker {
-	padding: 12px 15px;
-	background: #e3f2fd;
-	border: 2px solid #2196F3;
-	border-radius: 6px;
-	margin-bottom: 10px;
+.header-top {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	flex-wrap: wrap;
-	gap: 15px;
+	margin-bottom: 15px;
+	padding-bottom: 15px;
+	border-bottom: 2px solid #f0f0f0;
 }
 
-.count-label {
+h1 {
+	margin: 0;
+	color: #333;
+	font-size: 24px;
+}
+
+.header-meta {
 	display: flex;
 	align-items: center;
-	gap: 8px;
-	font-weight: 600;
-	color: #1565c0;
-	font-size: 14px;
+	gap: 20px;
 }
 
-.count-input {
-	padding: 6px 10px;
-	border: 2px solid #2196F3;
-	border-radius: 4px;
-	font-size: 14px;
-	width: 80px;
-	font-weight: 600;
-	background: #f5f5f5;
-	cursor: not-allowed;
-	text-align: center;
-}
-
-.count-input:focus {
-	outline: none;
-	border-color: #1976D2;
-	box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.1);
-}
-
-.count-display {
-	display: flex;
-	align-items: center;
-	gap: 15px;
-	font-size: 14px;
-}
-
-.count-display strong {
+.connection-status {
 	font-size: 18px;
+	padding: 4px 8px;
+	border-radius: 4px;
+	transition: all 0.3s;
+}
+
+.connection-status.connected {
+	opacity: 1;
+}
+
+.connection-status.disconnected {
+	opacity: 1;
+	animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+	0%, 100% { opacity: 1; }
+	50% { opacity: 0.4; }
+}
+
+.guest-count-compact {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 6px 12px;
+	background: #e3f2fd;
+	border: 1px solid #2196F3;
+	border-radius: 6px;
+	font-size: 13px;
+}
+
+.count-item {
+	color: #1565c0;
+	white-space: nowrap;
+}
+
+.count-item strong {
+	font-size: 16px;
 	color: #1976D2;
 }
 
-.count-display strong.count-mismatch {
+.count-item strong.count-mismatch {
 	color: #f44336;
 }
 
-.mismatch-warning {
+.count-divider {
+	color: #90caf9;
+	font-weight: 300;
+}
+
+.mismatch-badge {
 	background: #ffebee;
 	color: #c62828;
-	padding: 4px 10px;
+	padding: 2px 8px;
 	border-radius: 4px;
 	font-weight: 600;
+	font-size: 12px;
 	border: 1px solid #ef5350;
 }
 
-.info-message {
-	padding: 10px 15px;
-	background: #fff3cd;
-	border: 1px solid #ffc107;
+.age-breakdown {
+	display: flex;
+	gap: 20px;
+	padding: 12px;
+	background: #f8f9fa;
 	border-radius: 6px;
-	color: #856404;
-	font-size: 13px;
 	margin-bottom: 15px;
+	justify-content: space-around;
+}
+
+.age-stat {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 16px;
+	background: white;
+	border-radius: 6px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+	flex: 1;
+	justify-content: center;
+}
+
+.age-icon {
+	font-size: 20px;
+}
+
+.age-label {
+	font-size: 13px;
+	color: #666;
+	font-weight: 500;
+}
+
+.age-count {
+	font-size: 18px;
+	font-weight: 700;
+	color: #2196F3;
+	margin-left: auto;
 }
 
 .controls {

@@ -1505,39 +1505,8 @@
     },
     {
       "isGroup": true,
-      "groupName": "sisu-fam",
-      "members": [
-        {
-          "name": "Calista Rahardja",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Eugenius Teng",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Shania Rahardja",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Chloe Rahardja",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
       "groupName": "xiaoshu-fam",
       "members": [
-        {
-          "name": "Edy Rahardja",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Kiat Hui Rahardja",
-          "ageCategory": "adult"
-        },
         {
           "name": "Elgin Rahardja",
           "ageCategory": "teenager"
@@ -1722,12 +1691,50 @@
               "ageCategory": "adult"
             }
           ]
+        },
+        {
+          "isGroup": true,
+          "groupName": "xiaoshu-parents",
+          "members": [
+            {
+              "name": "Edy Rahardja",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Kiat Hui Rahardja",
+              "ageCategory": "adult"
+            }
+          ]
         }
       ]
     },
     {
       "name": "Table 3",
-      "guests": []
+      "guests": [
+        {
+          "isGroup": true,
+          "groupName": "sisu-fam",
+          "members": [
+            {
+              "name": "Shania Rahardja",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Eugenius Teng",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Chloe Rahardja",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Calista Rahardja",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
+        }
+      ]
     }
   ]
 }
