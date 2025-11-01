@@ -1,7 +1,18 @@
 {
+  "expectedGuestCount": 263,
   "guests": [
     {
       "name": "Sonia Yuan",
+      "ageCategory": "adult",
+      "notes": "Category: High School"
+    },
+    {
+      "name": "Alec Liu",
+      "ageCategory": "adult",
+      "notes": "Category: High School"
+    },
+    {
+      "name": "Louie Chen",
       "ageCategory": "adult",
       "notes": "Category: High School"
     },
@@ -27,7 +38,7 @@
     },
     {
       "name": "Jonathan Wong",
-      "ageCategory": "adult",
+      "ageCategory": "teenager",
       "notes": "Category: Stella"
     },
     {
@@ -37,12 +48,12 @@
     },
     {
       "name": "Natalie Wong",
-      "ageCategory": "adult",
+      "ageCategory": "teenager",
       "notes": "Category: Stella"
     },
     {
       "name": "Jennifer Wong",
-      "ageCategory": "adult",
+      "ageCategory": "teenager",
       "notes": "Category: Stella"
     },
     {
@@ -153,12 +164,12 @@
     },
     {
       "name": "Justin Chow",
-      "ageCategory": "adult",
+      "ageCategory": "teenager",
       "notes": "Category: kinzey"
     },
     {
       "name": "Nathanael Thie",
-      "ageCategory": "adult",
+      "ageCategory": "teenager",
       "notes": "Category: kinzey"
     },
     {
@@ -515,38 +526,8 @@
       "notes": "Category: Stella"
     },
     {
-      "isGroup": true,
-      "groupName": "Stella's family",
-      "members": [
-        {
-          "name": "KinYuet Yeung",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Wah Pun Li",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Alex Li",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Stella"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Uncle Eric",
-      "members": [
-        {
-          "name": "Eric Yeung",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Angela Kwan",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Stella"
+      "name": "Alex Li",
+      "ageCategory": "adult"
     },
     {
       "isGroup": true,
@@ -1267,14 +1248,6 @@
         {
           "name": "Phoebe Fam",
           "ageCategory": "teenager"
-        },
-        {
-          "name": "Shianti Tandiana",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Hermansyah Tjay",
-          "ageCategory": "adult"
         }
       ],
       "notes": "Category: Kinzey Family"
@@ -1409,21 +1382,6 @@
     },
     {
       "isGroup": true,
-      "groupName": "Meilina+Anton",
-      "members": [
-        {
-          "name": "Meilina Limyadi",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Lisa Setiawan",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
       "groupName": "Dicky+Ranti",
       "members": [
         {
@@ -1550,14 +1508,6 @@
       "groupName": "sisu-fam",
       "members": [
         {
-          "name": "Sunarto Rahardja",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Yin Ling Lai",
-          "ageCategory": "adult"
-        },
-        {
           "name": "Calista Rahardja",
           "ageCategory": "adult"
         },
@@ -1571,14 +1521,6 @@
         },
         {
           "name": "Chloe Rahardja",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Surya Rahardja",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Kasarina Sujono",
           "ageCategory": "adult"
         }
       ],
@@ -1609,24 +1551,6 @@
     },
     {
       "isGroup": true,
-      "groupName": "ahpe-fam",
-      "members": [
-        {
-          "name": "Untung Rahardja",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Ai Ni Rahardja",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Reymund Rahardja",
-          "ageCategory": "child"
-        }
-      ]
-    },
-    {
-      "isGroup": true,
       "groupName": "Kaelyn+Timothy",
       "members": [
         {
@@ -1649,20 +1573,6 @@
         },
         {
           "name": "Shane Chen",
-          "ageCategory": "adult"
-        }
-      ]
-    },
-    {
-      "isGroup": true,
-      "groupName": "Christine+Cheryto",
-      "members": [
-        {
-          "name": "Christine Rahardja",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Cheryto Rahardja",
           "ageCategory": "adult"
         }
       ]
@@ -1708,20 +1618,110 @@
   "tables": [
     {
       "name": "Table 1",
-      "guests": []
+      "guests": [
+        {
+          "name": "Lisa Setiawan",
+          "ageCategory": "adult"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Christine+Cheryto",
+          "members": [
+            {
+              "name": "Christine Rahardja",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Cheryto Rahardja",
+              "ageCategory": "adult"
+            }
+          ]
+        },
+        {
+          "name": "Wah Pun Li",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "KinYuet Yeung",
+          "ageCategory": "adult"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Uncle Eric",
+          "members": [
+            {
+              "name": "Eric Yeung",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Angela Kwan",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Stella"
+        },
+        {
+          "name": "Surya Rahardja",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Kasarina Sujono",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Meilina Limyadi",
+          "ageCategory": "adult"
+        },
+        {
+          "isGroup": true,
+          "groupName": "popodora",
+          "members": [
+            {
+              "name": "Shianti Tandiana",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Hermansyah Tjay",
+              "ageCategory": "adult"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Table 2",
       "guests": [
         {
-          "name": "Louie Chen",
-          "ageCategory": "adult",
-          "notes": "Category: High School"
+          "isGroup": true,
+          "groupName": "ahpe-fam",
+          "members": [
+            {
+              "name": "Ai Ni Rahardja",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Reymund Rahardja",
+              "ageCategory": "child"
+            },
+            {
+              "name": "Untung Rahardja",
+              "ageCategory": "adult"
+            }
+          ]
         },
         {
-          "name": "Alec Liu",
-          "ageCategory": "adult",
-          "notes": "Category: High School"
+          "isGroup": true,
+          "groupName": "sisu-parents",
+          "members": [
+            {
+              "name": "Sunarto Rahardja",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Yin Ling Lai",
+              "ageCategory": "adult"
+            }
+          ]
         }
       ]
     },

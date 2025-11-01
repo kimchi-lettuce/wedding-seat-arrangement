@@ -8,15 +8,30 @@
 				:class="['table-name-input', isGuestPool ? 'guest-pool-title' : '']"
 				placeholder="Table name"
 			/>
-			<span class="seat-count">{{ table.guests.length }} {{ isGuestPool ? 'unassigned' : 'seated' }}</span>
+			<span class="seat-count">{{ totalPeopleCount }} {{ isGuestPool ? 'unassigned' : 'seated' }}</span>
 			<button v-if="!isGuestPool" class="delete-btn" @click="$emit('remove')">×</button>
+		</div>
+		<div v-if="isGuestPool && table.guests.length > 0" class="search-container">
+			<input 
+				v-model="searchQuery"
+				type="text"
+				class="search-input"
+				placeholder="🔍 Search guests..."
+				@click.stop
+			/>
+			<span v-if="searchQuery" class="search-results-count">
+				{{ filteredPeopleCount }} of {{ totalPeopleCount }}
+			</span>
 		</div>
 		<div v-if="isGuestPool && table.guests.length === 0" class="empty-message">
 			🎉 All guests have been assigned!
 		</div>
+		<div v-if="isGuestPool && searchQuery && filteredGuests.length === 0" class="empty-message">
+			No guests found matching "{{ searchQuery }}"
+		</div>
 		<draggable 
-			:model-value="table.guests"
-			@update:model-value="$emit('update:guests', $event)"
+			:model-value="isGuestPool ? filteredGuests : table.guests"
+			@update:model-value="handleUpdate"
 			group="guests"
 			class="table-list"
 			item-key="id"
@@ -32,7 +47,7 @@
 </template>
 
 <script setup>
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import draggable from 'vuedraggable'
 import GuestItem from './GuestItem.vue'
 
@@ -49,6 +64,8 @@ const props = defineProps({
 
 const emit = defineEmits(['remove', 'update:guests', 'update:name'])
 
+const searchQuery = ref('')
+
 const tableName = computed({
 	get() {
 		return props.table.name
@@ -57,6 +74,87 @@ const tableName = computed({
 		emit('update:name', value)
 	}
 })
+
+/**
+ * Count total number of people (individuals + group members)
+ */
+const totalPeopleCount = computed(() => {
+	return props.table.guests.reduce((count, guest) => {
+		if (guest.isGroup && guest.members) {
+			return count + guest.members.length
+		}
+		return count + 1
+	}, 0)
+})
+
+/**
+ * Count total number of people in filtered results
+ */
+const filteredPeopleCount = computed(() => {
+	return filteredGuests.value.reduce((count, guest) => {
+		if (guest.isGroup && guest.members) {
+			return count + guest.members.length
+		}
+		return count + 1
+	}, 0)
+})
+
+/**
+ * Filter guests based on search query
+ */
+const filteredGuests = computed(() => {
+	if (!props.isGuestPool || !searchQuery.value) {
+		return props.table.guests
+	}
+	
+	const query = searchQuery.value.toLowerCase()
+	
+	return props.table.guests.filter(guest => {
+		// Search in individual guest name
+		if (!guest.isGroup && guest.name.toLowerCase().includes(query)) {
+			return true
+		}
+		
+		// Search in group name
+		if (guest.isGroup && guest.groupName.toLowerCase().includes(query)) {
+			return true
+		}
+		
+		// Search in group member names
+		if (guest.isGroup && guest.members) {
+			return guest.members.some(member => 
+				member.name.toLowerCase().includes(query)
+			)
+		}
+		
+		return false
+	})
+})
+
+/**
+ * Handle drag and drop updates
+ * When filtering is active, we need to map the filtered list back to the full list
+ */
+function handleUpdate(updatedList) {
+	if (!props.isGuestPool || !searchQuery.value) {
+		// No filtering active, pass through directly
+		emit('update:guests', updatedList)
+		return
+	}
+	
+	// When filtering is active and items are dragged out, update the full list
+	// The updatedList contains the filtered items that remain
+	const removedItems = filteredGuests.value.filter(
+		item => !updatedList.some(updated => updated.id === item.id)
+	)
+	
+	// Update the full list by removing the dragged-out items
+	const newFullList = props.table.guests.filter(
+		guest => !removedItems.some(removed => removed.id === guest.id)
+	)
+	
+	emit('update:guests', newFullList)
+}
 </script>
 
 <style scoped>
@@ -85,6 +183,38 @@ const tableName = computed({
 
 .guest-pool-card .table-header {
 	border-bottom-color: #2196F3;
+}
+
+.search-container {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 15px;
+}
+
+.search-input {
+	flex: 1;
+	padding: 8px 12px;
+	border: 2px solid #2196F3;
+	border-radius: 6px;
+	font-size: 14px;
+	outline: none;
+	transition: all 0.2s;
+}
+
+.search-input:focus {
+	border-color: #1976D2;
+	box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.1);
+}
+
+.search-results-count {
+	font-size: 12px;
+	color: #666;
+	white-space: nowrap;
+	background: #e3f2fd;
+	padding: 4px 8px;
+	border-radius: 4px;
+	font-weight: 500;
 }
 
 .table-name-input {

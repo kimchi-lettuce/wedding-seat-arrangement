@@ -71,6 +71,11 @@ export interface Table {
  * Root structure of guests.json
  */
 export interface GuestsData {
+	/**
+	 * Expected total number of guests (for validation)
+	 * Set this to track if any guests are accidentally lost during editing
+	 */
+	expectedGuestCount?: number
 	/** 
 	 * Array of unassigned guests/groups
 	 * These will appear in the "Unassigned Guests" section
@@ -87,6 +92,7 @@ export interface GuestsData {
  * Example guests.json structure:
  * 
  * {
+ *   "expectedGuestCount": 263,
  *   "guests": [
  *     { 
  *       "name": "John Smith",
@@ -117,6 +123,5 @@ export interface GuestsData {
  *     }
  *   ]
  * }
- */
  */
 
