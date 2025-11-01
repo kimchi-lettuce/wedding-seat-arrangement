@@ -1,16 +1,6 @@
 {
   "guests": [
     {
-      "name": "Alec Liu",
-      "ageCategory": "adult",
-      "notes": "Category: High School"
-    },
-    {
-      "name": "Louie Chen",
-      "ageCategory": "adult",
-      "notes": "Category: High School"
-    },
-    {
       "name": "Sonia Yuan",
       "ageCategory": "adult",
       "notes": "Category: High School"
@@ -1360,7 +1350,7 @@
         },
         {
           "name": "Daniel Suwito",
-          "ageCategory": "baby"
+          "ageCategory": "adult"
         },
         {
           "name": "Evelyn Suwito",
@@ -1368,7 +1358,7 @@
         },
         {
           "name": "Dylan Suwito",
-          "ageCategory": "adult"
+          "ageCategory": "baby"
         }
       ],
       "notes": "Category: kinzey2"
@@ -1715,5 +1705,29 @@
       "notes": "Category: Kids"
     }
   ],
-  "tables": []
+  "tables": [
+    {
+      "name": "Table 1",
+      "guests": []
+    },
+    {
+      "name": "Table 2",
+      "guests": [
+        {
+          "name": "Louie Chen",
+          "ageCategory": "adult",
+          "notes": "Category: High School"
+        },
+        {
+          "name": "Alec Liu",
+          "ageCategory": "adult",
+          "notes": "Category: High School"
+        }
+      ]
+    },
+    {
+      "name": "Table 3",
+      "guests": []
+    }
+  ]
 }
