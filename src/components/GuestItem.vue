@@ -12,9 +12,14 @@
 				🍽️ {{ guest.dietaryRestrictions }}
 			</div>
 			<div v-if="guest.isGroup && guest.members" class="group-members">
-				<span v-for="(member, idx) in guest.members" :key="idx" :class="['member-tag', member.ageCategory]">
-					{{ formatMemberName(member) }}
-				</span>
+				<div v-for="(member, idx) in guest.members" :key="idx" class="member-item">
+					<span :class="['member-tag', member.ageCategory]">
+						{{ formatMemberName(member) }}
+					</span>
+					<div v-if="member.dietaryRestrictions" class="member-dietary">
+						🍽️ {{ member.dietaryRestrictions }}
+					</div>
+				</div>
 			</div>
 		</div>
 	</div>
@@ -157,9 +162,15 @@ function ageCategoryIcon(category) {
 
 .group-members {
 	display: flex;
-	flex-wrap: wrap;
-	gap: 4px;
+	flex-direction: column;
+	gap: 6px;
 	margin-top: 4px;
+}
+
+.member-item {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
 }
 
 .member-tag {
@@ -169,6 +180,18 @@ function ageCategoryIcon(category) {
 	border-radius: 12px;
 	color: #555;
 	white-space: nowrap;
+	align-self: flex-start;
+}
+
+.member-dietary {
+	font-size: 10px;
+	color: #666;
+	font-style: italic;
+	padding: 2px 6px;
+	background: #fff9c4;
+	border-radius: 4px;
+	margin-left: 8px;
+	align-self: flex-start;
 }
 
 .member-tag.adult {
