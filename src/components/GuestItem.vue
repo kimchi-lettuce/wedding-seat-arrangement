@@ -4,14 +4,23 @@
 		<div class="guest-content">
 			<div class="guest-name-row">
 				<span class="guest-name">{{ displayName }}</span>
-				<button 
-					v-if="guest.isGroup && guest.members && guest.members.length > 1" 
-					class="reorder-btn"
-					@click.stop="$emit('reorder-members')"
-					title="Reorder members"
-				>
-					⇅
-				</button>
+				<div v-if="guest.isGroup && guest.members" class="group-actions">
+					<button 
+						v-if="guest.members.length > 1"
+						class="reorder-btn"
+						@click.stop="$emit('reorder-members')"
+						title="Reorder members"
+					>
+						⇅
+					</button>
+					<button 
+						class="break-apart-btn"
+						@click.stop="$emit('break-apart')"
+						title="Break apart group"
+					>
+						💥
+					</button>
+				</div>
 				<span v-if="!guest.isGroup && guest.ageCategory" :class="['age-badge', guest.ageCategory]">
 					{{ ageCategoryIcon(guest.ageCategory) }}
 				</span>
@@ -133,6 +142,12 @@ function ageCategoryIcon(category) {
 	flex: 1;
 }
 
+.group-actions {
+	display: flex;
+	gap: 6px;
+	flex-shrink: 0;
+}
+
 .reorder-btn {
 	background: #2196F3;
 	color: white;
@@ -148,6 +163,24 @@ function ageCategoryIcon(category) {
 
 .reorder-btn:hover {
 	background: #1976D2;
+	transform: scale(1.1);
+}
+
+.break-apart-btn {
+	background: #ff9800;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	padding: 4px 8px;
+	font-size: 14px;
+	cursor: pointer;
+	transition: all 0.2s;
+	flex-shrink: 0;
+	line-height: 1;
+}
+
+.break-apart-btn:hover {
+	background: #f57c00;
 	transform: scale(1.1);
 }
 

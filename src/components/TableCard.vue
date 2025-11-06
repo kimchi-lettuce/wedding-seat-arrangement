@@ -29,21 +29,31 @@
 		<div v-if="isGuestPool && searchQuery && filteredGuests.length === 0" class="empty-message">
 			No guests found matching "{{ searchQuery }}"
 		</div>
-		<draggable 
-			:model-value="isGuestPool ? filteredGuests : table.guests"
-			@update:model-value="handleUpdate"
-			group="guests"
-			class="table-list"
-			item-key="id"
-		>
+		<div class="table-list-container" :class="{ 'expanded': isExpanded }">
+			<draggable 
+				:model-value="isGuestPool ? filteredGuests : table.guests"
+				@update:model-value="handleUpdate"
+				group="guests"
+				class="table-list"
+				item-key="id"
+			>
 			<template #item="{ element, index: guestIndex }">
 				<GuestItem 
 					:guest="element"
 					:order="isGuestPool ? null : guestIndex + 1"
 					@reorder-members="openReorderModal(element)"
+					@break-apart="breakApartGroup(element)"
 				/>
 			</template>
-		</draggable>
+			</draggable>
+		</div>
+		<button 
+			v-if="table.guests.length > 0"
+			class="expand-toggle-btn"
+			@click="isExpanded = !isExpanded"
+		>
+			{{ isExpanded ? '▲ Collapse' : '▼ Expand' }}
+		</button>
 
 		<!-- Reorder Members Modal -->
 		<ReorderMembersModal
@@ -77,6 +87,7 @@ const emit = defineEmits(['remove', 'update:guests', 'update:name'])
 const searchQuery = ref('')
 const showReorderModal = ref(false)
 const selectedGuest = ref(null)
+const isExpanded = ref(false)
 
 const tableName = computed({
 	get() {
@@ -195,6 +206,41 @@ function handleReorderSave(reorderedMembers) {
 	
 	emit('update:guests', updatedGuests)
 }
+
+/**
+ * Break apart a group into individual guests
+ */
+function breakApartGroup(guest) {
+	if (!guest.isGroup || !guest.members || guest.members.length === 0) {
+		return
+	}
+	
+	const groupName = guest.groupName
+	const confirmMsg = `Are you sure you want to break apart "${groupName}"?\n\nThis will convert all ${guest.members.length} members into individual guests.`
+	
+	if (!confirm(confirmMsg)) {
+		return
+	}
+	
+	// Find the index of the group in the current table
+	const groupIndex = props.table.guests.findIndex(g => g.id === guest.id)
+	
+	// Create individual guest objects from group members
+	const individualGuests = guest.members.map((member, idx) => ({
+		id: Date.now() + idx, // Generate unique IDs using timestamp
+		name: member.name,
+		ageCategory: member.ageCategory || 'adult',
+		dietaryRestrictions: member.dietaryRestrictions,
+		notes: guest.notes || member.notes,
+		isGroup: false
+	}))
+	
+	// Replace the group with individual guests
+	const updatedGuests = [...props.table.guests]
+	updatedGuests.splice(groupIndex, 1, ...individualGuests)
+	
+	emit('update:guests', updatedGuests)
+}
 </script>
 
 <style scoped>
@@ -292,11 +338,46 @@ function handleReorderSave(reorderedMembers) {
 	white-space: nowrap;
 }
 
+.table-list-container {
+	max-height: 200px;
+	overflow-y: auto;
+	overflow-x: hidden;
+	transition: max-height 0.3s ease;
+	margin-bottom: 10px;
+}
+
+.table-list-container.expanded {
+	max-height: none;
+	overflow-y: visible;
+}
+
 .table-list {
 	min-height: 150px;
 	display: flex;
 	flex-direction: column;
 	gap: 8px;
+}
+
+.expand-toggle-btn {
+	width: 100%;
+	padding: 8px;
+	background: #f5f5f5;
+	color: #666;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	font-size: 12px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.2s;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 4px;
+}
+
+.expand-toggle-btn:hover {
+	background: #e0e0e0;
+	color: #333;
 }
 
 .delete-btn {

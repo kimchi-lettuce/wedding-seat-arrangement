@@ -257,6 +257,16 @@ function loadData(data) {
 	// Load expected guest count
 	expectedGuestCount.value = data.expectedGuestCount || null
 
+	// Load price per category
+	if (data.pricePerCategory) {
+		pricePerCategory.value = {
+			adult: data.pricePerCategory.adult || 0,
+			teenager: data.pricePerCategory.teenager || 0,
+			child: data.pricePerCategory.child || 0,
+			baby: data.pricePerCategory.baby || 0
+		}
+	}
+
 	// Reset ID counters
 	nextGuestId = 1
 	nextTableId = 1
@@ -304,6 +314,7 @@ function sendUpdate() {
 		// Strip IDs before sending
 		const data = {
 			expectedGuestCount: expectedGuestCount.value,
+			pricePerCategory: pricePerCategory.value,
 			guests: unassignedTable ? unassignedTable.guests.map(({ id, ...guest }) => guest) : [],
 			tables: regularTables.map(({ id, guests, ...table }) => ({
 				...table,
@@ -317,6 +328,11 @@ function sendUpdate() {
 
 // Watch for changes and send updates
 watch([tables], () => {
+	sendUpdate()
+}, { deep: true })
+
+// Watch for price changes
+watch(pricePerCategory, () => {
 	sendUpdate()
 }, { deep: true })
 
