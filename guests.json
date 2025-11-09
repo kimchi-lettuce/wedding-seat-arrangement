@@ -554,21 +554,6 @@
     },
     {
       "isGroup": true,
-      "groupName": "Dinh+Vinh",
-      "members": [
-        {
-          "name": "Dinh Chau",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Vien Ho",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
       "groupName": "Dajadjang+Harteti",
       "members": [
         {
@@ -581,43 +566,6 @@
         }
       ],
       "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Sheren+parents",
-      "members": [
-        {
-          "name": "Yanni Tjay",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Armin Mursid",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "name": "Mutiara Dewi",
-      "ageCategory": "adult"
-    },
-    {
-      "isGroup": true,
-      "groupName": "David+Cindy",
-      "members": [
-        {
-          "name": "David Lee",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Cindy Wong",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Chelsea Lee",
-          "ageCategory": "child"
-        }
-      ]
     },
     {
       "isGroup": true,
@@ -660,21 +608,6 @@
         },
         {
           "name": "Sandy Hariman",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Eddie+Helen",
-      "members": [
-        {
-          "name": "Eddie Lek",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Helen Lek",
           "ageCategory": "adult"
         }
       ],
@@ -725,28 +658,6 @@
         }
       ],
       "notes": "Category: kinzey2"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Martin+Yulita",
-      "members": [
-        {
-          "name": "Martin Limyadi",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Yulita Limyadi",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Isco Limyadi",
-          "ageCategory": "child"
-        },
-        {
-          "name": "Franco Limyadi",
-          "ageCategory": "child"
-        }
-      ]
     },
     {
       "isGroup": true,
@@ -876,20 +787,6 @@
     },
     {
       "isGroup": true,
-      "groupName": "Samuel+Hannah",
-      "members": [
-        {
-          "name": "Samuel Tang",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Hannah Tang",
-          "ageCategory": "adult"
-        }
-      ]
-    },
-    {
-      "isGroup": true,
       "groupName": "Marliana+Hanrimpandey+Shir Tyng+Marvin",
       "members": [
         {
@@ -959,10 +856,6 @@
         },
         {
           "name": "Kasarina Sujono",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Meilina Limyadi",
           "ageCategory": "adult"
         },
         {
@@ -1160,10 +1053,6 @@
             }
           ],
           "notes": "Category: Kinzey Family"
-        },
-        {
-          "name": "Fie Lan Jauw",
-          "ageCategory": "adult"
         },
         {
           "isGroup": true,
@@ -1515,11 +1404,117 @@
     },
     {
       "name": "Table 10",
-      "guests": []
+      "guests": [
+        {
+          "name": "Armin Mursid",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Yanni Tjay",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Mutiara Dewi",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Fie Lan Jauw",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Meilina Limyadi",
+          "ageCategory": "adult"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Martin+Yulita",
+          "members": [
+            {
+              "name": "Yulita Limyadi",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Isco Limyadi",
+              "ageCategory": "child"
+            },
+            {
+              "name": "Franco Limyadi",
+              "ageCategory": "child"
+            },
+            {
+              "name": "Martin Limyadi",
+              "ageCategory": "adult"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Table 11",
-      "guests": []
+      "guests": [
+        {
+          "isGroup": true,
+          "groupName": "Dinh+Vinh",
+          "members": [
+            {
+              "name": "Dinh Chau",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Vien Ho",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
+        },
+        {
+          "isGroup": true,
+          "groupName": "David+Cindy",
+          "members": [
+            {
+              "name": "David Lee",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Cindy Wong",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Chelsea Lee",
+              "ageCategory": "child"
+            }
+          ]
+        },
+        {
+          "isGroup": true,
+          "groupName": "Eddie+Helen",
+          "members": [
+            {
+              "name": "Eddie Lek",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Helen Lek",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Samuel+Hannah",
+          "members": [
+            {
+              "name": "Samuel Tang",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Hannah Tang",
+              "ageCategory": "adult"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Table 12",
