@@ -47,7 +47,8 @@ function readGuestsFile() {
 		return JSON.parse(data)
 	} catch (error) {
 		console.error('Error reading guests.json:', error)
-		return { guests: [], tables: [] }
+		// Return null instead of empty data to signal parsing error
+		return null
 	}
 }
 
@@ -67,6 +68,9 @@ function writeGuestsFile(data) {
 // REST endpoints
 app.get('/api/guests', (req, res) => {
 	const data = readGuestsFile()
+	if (data === null) {
+		return res.status(500).json({ error: 'Failed to read guests.json - file may be corrupted' })
+	}
 	res.json(data)
 })
 
@@ -84,7 +88,13 @@ io.on('connection', (socket) => {
 	console.log('Client connected:', socket.id)
 
 	// Send initial data
-	socket.emit('data', readGuestsFile())
+	const initialData = readGuestsFile()
+	if (initialData !== null) {
+		socket.emit('data', initialData)
+	} else {
+		console.error('Cannot send data to client - guests.json has parsing errors')
+		socket.emit('error', { message: 'Failed to load guests.json - file may be corrupted' })
+	}
 
 	// Handle updates from client
 	socket.on('update', (data) => {
@@ -110,8 +120,12 @@ const watcher = watch(GUESTS_FILE, {
 watcher.on('change', () => {
 	console.log('guests.json changed externally')
 	const data = readGuestsFile()
-	// Broadcast to all clients
-	io.emit('data', data)
+	// Only broadcast if data is valid
+	if (data !== null) {
+		io.emit('data', data)
+	} else {
+		console.error('File change detected but guests.json has parsing errors - not broadcasting')
+	}
 })
 
 const PORT = 3001

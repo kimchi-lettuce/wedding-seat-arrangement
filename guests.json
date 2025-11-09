@@ -253,11 +253,6 @@
       ]
     },
     {
-      "name": "Ke Ni Alimansyah",
-      "ageCategory": "adult",
-      "notes": "Category: Kinzey:relative"
-    },
-    {
       "name": "Leo Ng Hrsnya",
       "ageCategory": "adult"
     },
@@ -589,6 +584,25 @@
     },
     {
       "isGroup": true,
+      "groupName": "Sheren+parents",
+      "members": [
+        {
+          "name": "Yanni Tjay",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Armin Mursid",
+          "ageCategory": "adult"
+        }
+      ],
+      "notes": "Category: Kinzey Family"
+    },
+    {
+      "name": "Mutiara Dewi",
+      "ageCategory": "adult"
+    },
+    {
+      "isGroup": true,
       "groupName": "David+Cindy",
       "members": [
         {
@@ -691,72 +705,15 @@
     },
     {
       "isGroup": true,
-      "groupName": "Sheren+parents",
-      "members": [
-        {
-          "name": "Yanni Tjay",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Armin Mursid",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Sheren Mursid",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Jason+Nikki",
-      "members": [
-        {
-          "name": "Jason Alimansyah",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Nikki Mandini",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Mutiara Dewi",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Cindy+Denny",
-      "members": [
-        {
-          "name": "Cindy Setiawan",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Denny Watihenu",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Vincent Watihenu",
-          "ageCategory": "teenager"
-        },
-        {
-          "name": "Denzel Watihenu",
-          "ageCategory": "teenager"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
       "groupName": "Suwito-fam",
       "members": [
         {
           "name": "Marsha Mursid",
           "ageCategory": "adult"
+        },
+        {
+          "name": "Dylan Suwito",
+          "ageCategory": "baby"
         },
         {
           "name": "Daniel Suwito",
@@ -765,10 +722,6 @@
         {
           "name": "Evelyn Suwito",
           "ageCategory": "adult"
-        },
-        {
-          "name": "Dylan Suwito",
-          "ageCategory": "baby"
         }
       ],
       "notes": "Category: kinzey2"
@@ -843,25 +796,6 @@
           "ageCategory": "child"
         }
       ]
-    },
-    {
-      "name": "Fie Lan Jauw",
-      "ageCategory": "adult"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Samuel+Agnes",
-      "members": [
-        {
-          "name": "Agnes Alimansjah",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Samuel Lin",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
     },
     {
       "isGroup": true,
@@ -1179,7 +1113,74 @@
     },
     {
       "name": "Table 5",
-      "guests": []
+      "guests": [
+        {
+          "isGroup": true,
+          "groupName": "Jason+Nikki",
+          "members": [
+            {
+              "name": "Jason Alimansyah",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Nikki Mandini",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
+        },
+        {
+          "name": "Sheren Mursid",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Ke Ni Alimansyah",
+          "ageCategory": "adult",
+          "notes": "Category: Kinzey:relative"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Cindy+Denny",
+          "members": [
+            {
+              "name": "Cindy Setiawan",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Denny Watihenu",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Vincent Watihenu",
+              "ageCategory": "teenager"
+            },
+            {
+              "name": "Denzel Watihenu",
+              "ageCategory": "teenager"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
+        },
+        {
+          "name": "Fie Lan Jauw",
+          "ageCategory": "adult"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Samuel+Agnes",
+          "members": [
+            {
+              "name": "Agnes Alimansjah",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Samuel Lin",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
+        }
+      ]
     },
     {
       "name": "Table 6",
