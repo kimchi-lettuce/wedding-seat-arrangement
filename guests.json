@@ -13,183 +13,249 @@
       "members": [
         {
           "name": "Sonia Yuan",
-          "ageCategory": "adult"
+          "ageCategory": "adult",
+          "notes:": "Category: Kinzey:highschool-girls"
         },
         {
           "name": "Sophie Kwon",
-          "ageCategory": "adult"
+          "ageCategory": "adult",
+          "notes:": "Category: Kinzey:highschool-girls"
         }
       ],
       "notes": "Category: High School"
     },
     {
+      "isGroup": true,
+      "groupName": "Karlon+Beth",
+      "members": [
+        {
+          "name": "Cyril Ho",
+          "ageCategory": "adult",
+          "notes": "Category: uni"
+        },
+        {
+          "name": "Karlon Tse",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Beth Tse",
+          "ageCategory": "adult"
+        }
+      ],
+      "notes": "Category: uni"
+    },
+    {
+      "name": "Kylie Ho",
+      "ageCategory": "adult",
+      "dietaryRestrictions": "Seafood!",
+      "notes": "Category: kinzey",
+      "isGroup": false
+    },
+    {
       "name": "Alec Liu",
       "ageCategory": "adult",
-      "notes": "Category: High School"
+      "notes": "Category: Kinzey:highschool-boys"
     },
     {
       "name": "Louie Chen",
       "ageCategory": "adult",
-      "notes": "Category: High School"
+      "notes": "Category: Kinzey:highschool-boys"
     },
     {
       "name": "Justin Dinh",
       "ageCategory": "adult",
-      "notes": "Category: High School"
-    },
-    {
-      "name": "David Tang",
-      "ageCategory": "adult",
-      "notes": "Category: Stella"
-    },
-    {
-      "name": "Andrew Kouch",
-      "ageCategory": "adult",
-      "notes": "Category: Stella"
-    },
-    {
-      "name": "Joanne Lim",
-      "ageCategory": "adult",
-      "notes": "Category: Stella"
-    },
-    {
-      "name": "Michella Kay",
-      "ageCategory": "adult",
-      "notes": "Category: Stella"
+      "notes": "Category: Kinzey:highschool-boys"
     },
     {
       "name": "Marco Chan",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Jefferson Liauw",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:uni"
+    },
+    {
+      "isGroup": true,
+      "groupName": "Ho Jun Tang + Friends",
+      "members": [
+        {
+          "name": "Ho Jun Tang",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Ben Delaney",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Adrian Brossard",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Vanessa Zhao",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Henry Morton",
+          "ageCategory": "adult"
+        }
+      ]
     },
     {
       "name": "Evan Lee",
       "ageCategory": "adult",
+      "notes": "Category: Kinzey:uni_volleyball"
+    },
+    {
+      "isGroup": true,
+      "groupName": "Justin+Nathanael",
+      "members": [
+        {
+          "name": "Justin Chow",
+          "ageCategory": "teenager"
+        },
+        {
+          "name": "Nathanael Thie",
+          "ageCategory": "teenager"
+        },
+        {
+          "name": "Stephanie Wu",
+          "ageCategory": "adult",
+          "notes": "Category: kinzey"
+        },
+        {
+          "name": "Daniel Chin",
+          "ageCategory": "adult",
+          "notes": "Category: kinzey"
+        }
+      ],
       "notes": "Category: kinzey"
     },
     {
       "name": "Carmen Nguyen",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Vitou Seng",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Kenny Zhou",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Wilson Leung",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Ying Zhang",
       "ageCategory": "adult",
       "dietaryRestrictions": "No sugar or carbs",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Justin Ahyong",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Swinson Zhang",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Joseph Day",
       "ageCategory": "adult",
       "dietaryRestrictions": "Peanuts",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Angus Wong",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Parker Zhu",
       "ageCategory": "adult",
       "dietaryRestrictions": "No ginger no broad beans",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Phoebe Tao",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Grace Chen",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Nathan Chen",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Jason Jung",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church_highschool"
     },
     {
       "name": "William Cheng",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Dickson Lam",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: Kinzey:church"
     },
     {
       "name": "Jenny Tien",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: kinzey:church"
     },
     {
       "name": "Peter Chen",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: kinzey:church"
     },
     {
       "name": "Fiona Lam",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: kinzey:church"
     },
     {
       "name": "Annie Zhang",
       "ageCategory": "adult",
-      "notes": "Category: kinzey"
+      "notes": "Category: kinzey:church"
     },
     {
-      "name": "Anna Ho",
-      "ageCategory": "adult",
-      "notes": "Category: kinzey2"
-    },
-    {
-      "name": "Teresa Ho",
-      "ageCategory": "adult",
-      "dietaryRestrictions": "Peanut allergy.",
-      "notes": "Category: kinzey2"
+      "isGroup": true,
+      "groupName": "Anna+TeresaHo",
+      "members": [
+        {
+          "name": "Anna Ho",
+          "ageCategory": "adult",
+          "notes": "Category: Kinzey:familyfriend"
+        },
+        {
+          "name": "Teresa Ho",
+          "ageCategory": "adult",
+          "dietaryRestrictions": "Peanut allergy.",
+          "notes": "Category: Kinzey:familyfriend_church"
+        }
+      ]
     },
     {
       "name": "Ke Ni Alimansyah",
       "ageCategory": "adult",
-      "notes": "Category: Kinzey Family"
+      "notes": "Category: Kinzey:relative"
     },
     {
       "name": "Leo Ng Hrsnya",
@@ -291,165 +357,6 @@
         }
       ],
       "notes": "Category: High School"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Fransisca",
-      "members": [
-        {
-          "name": "Fransisca Rahardja",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "name": "Alex Li",
-      "ageCategory": "adult"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Ernest",
-      "members": [
-        {
-          "name": "Ernest Chiang",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Carmen Chiang",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Stella"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Nathan+Josephine",
-      "members": [
-        {
-          "name": "Nathan Chang",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Josephine Chang",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Stella"
-    },
-    {
-      "name": "John Wang",
-      "ageCategory": "adult",
-      "notes": "Category: Stella",
-      "isGroup": false
-    },
-    {
-      "name": "Maisie Wang",
-      "ageCategory": "baby",
-      "notes": "Category: Stella",
-      "isGroup": false
-    },
-    {
-      "isGroup": true,
-      "groupName": "Nini",
-      "members": [
-        {
-          "name": "Sydney Yin",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Kenny Yin",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Stella"
-    },
-    {
-      "name": "Victor Fang",
-      "ageCategory": "adult",
-      "notes": "Category: Stella",
-      "isGroup": false
-    },
-    {
-      "name": "Jasmine Yang",
-      "ageCategory": "adult",
-      "notes": "Category: Stella",
-      "isGroup": false
-    },
-    {
-      "isGroup": true,
-      "groupName": "Cindy+Ed",
-      "members": [
-        {
-          "name": "Cindy Lu",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Edward Lu",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Stella"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Lillian+Alex",
-      "members": [
-        {
-          "name": "Lillian Ng",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Alex Ng",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Stella"
-    },
-    {
-      "isGroup": true,
-      "groupName": "JasonLee",
-      "members": [
-        {
-          "name": "Jason Lee",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Lesley Lee",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Stella"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Teresa+Josh",
-      "members": [
-        {
-          "name": "Teresa Chen",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Josh Chen",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Stella"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Fiona+Wei",
-      "members": [
-        {
-          "name": "Fiona Kouch",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "George Zhuang",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Stella"
     },
     {
       "isGroup": true,
@@ -938,13 +845,13 @@
       ]
     },
     {
+      "name": "Fie Lan Jauw",
+      "ageCategory": "adult"
+    },
+    {
       "isGroup": true,
       "groupName": "Samuel+Agnes",
       "members": [
-        {
-          "name": "Fie Lan Jauw",
-          "ageCategory": "adult"
-        },
         {
           "name": "Agnes Alimansjah",
           "ageCategory": "adult"
@@ -1030,49 +937,6 @@
         {
           "name": "Dominique Tran",
           "ageCategory": "child"
-        }
-      ]
-    },
-    {
-      "isGroup": true,
-      "groupName": "xiaoshu-fam",
-      "members": [
-        {
-          "name": "Elgin Rahardja",
-          "ageCategory": "teenager"
-        },
-        {
-          "name": "Kiran Rahardja",
-          "ageCategory": "teenager"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Kaelyn+Timothy",
-      "members": [
-        {
-          "name": "Kaelyn Tang",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Timothy Tang",
-          "ageCategory": "adult"
-        }
-      ]
-    },
-    {
-      "isGroup": true,
-      "groupName": "Krystal+Shane",
-      "members": [
-        {
-          "name": "Krystal Rahardja",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Shane Chen",
-          "ageCategory": "adult"
         }
       ]
     },
@@ -1259,40 +1123,63 @@
             }
           ],
           "notes": "Category: Kinzey Family"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Krystal+Shane",
+          "members": [
+            {
+              "name": "Shane Chen",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Krystal Rahardja",
+              "ageCategory": "adult"
+            }
+          ]
+        },
+        {
+          "isGroup": true,
+          "groupName": "Kaelyn+Timothy",
+          "members": [
+            {
+              "name": "Timothy Tang",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Kaelyn Tang",
+              "ageCategory": "adult"
+            }
+          ]
+        },
+        {
+          "name": "Alex Li",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Fransisca Rahardja",
+          "ageCategory": "adult"
+        },
+        {
+          "isGroup": true,
+          "groupName": "xiaoshu-fam",
+          "members": [
+            {
+              "name": "Elgin Rahardja",
+              "ageCategory": "teenager"
+            },
+            {
+              "name": "Kiran Rahardja",
+              "ageCategory": "teenager"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
         }
       ]
     },
     {
       "name": "Table 5",
-      "guests": [
-        {
-          "isGroup": true,
-          "groupName": "Karlon+Beth",
-          "members": [
-            {
-              "name": "Cyril Ho",
-              "ageCategory": "adult",
-              "notes": "Category: uni"
-            },
-            {
-              "name": "Karlon Tse",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Beth Tse",
-              "ageCategory": "adult"
-            }
-          ],
-          "notes": "Category: uni"
-        },
-        {
-          "name": "Kylie Ho",
-          "ageCategory": "adult",
-          "dietaryRestrictions": "Seafood!",
-          "notes": "Category: kinzey",
-          "isGroup": false
-        }
-      ]
+      "guests": []
     },
     {
       "name": "Table 6",
@@ -1627,72 +1514,185 @@
     },
     {
       "name": "Table 10",
-      "guests": [
-        {
-          "isGroup": true,
-          "groupName": "Ho Jun Tang + Friends",
-          "members": [
-            {
-              "name": "Ho Jun Tang",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Ben Delaney",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Adrian Brossard",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Vanessa Zhao",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Henry Morton",
-              "ageCategory": "adult"
-            }
-          ]
-        }
-      ]
+      "guests": []
     },
     {
       "name": "Table 11",
+      "guests": []
+    },
+    {
+      "name": "Table 12",
       "guests": [
         {
           "isGroup": true,
-          "groupName": "Justin+Nathanael",
+          "groupName": "Ernest",
           "members": [
             {
-              "name": "Justin Chow",
-              "ageCategory": "teenager"
+              "name": "Ernest Chiang",
+              "ageCategory": "adult"
             },
             {
-              "name": "Nathanael Thie",
-              "ageCategory": "teenager"
-            },
-            {
-              "name": "Stephanie Wu",
-              "ageCategory": "adult",
-              "notes": "Category: kinzey"
-            },
-            {
-              "name": "Daniel Chin",
-              "ageCategory": "adult",
-              "notes": "Category: kinzey"
+              "name": "Carmen Chiang",
+              "ageCategory": "adult"
             }
           ],
-          "notes": "Category: kinzey"
+          "notes": "Category: Stella"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Nathan+Josephine",
+          "members": [
+            {
+              "name": "Nathan Chang",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Josephine Chang",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Stella"
+        },
+        {
+          "name": "John Wang",
+          "ageCategory": "adult",
+          "notes": "Category: Stella",
+          "isGroup": false
+        },
+        {
+          "name": "Maisie Wang",
+          "ageCategory": "baby",
+          "notes": "Category: Stella",
+          "isGroup": false
+        },
+        {
+          "isGroup": true,
+          "groupName": "Nini",
+          "members": [
+            {
+              "name": "Sydney Yin",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Kenny Yin",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Stella"
+        },
+        {
+          "isGroup": true,
+          "groupName": "JasonLee",
+          "members": [
+            {
+              "name": "Jason Lee",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Lesley Lee",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Stella"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Teresa+Josh",
+          "members": [
+            {
+              "name": "Teresa Chen",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Josh Chen",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Stella"
         }
       ]
     },
     {
-      "name": "Table 12",
-      "guests": []
-    },
-    {
       "name": "Table 13",
-      "guests": []
+      "guests": [
+        {
+          "name": "Victor Fang",
+          "ageCategory": "adult",
+          "notes": "Category: Stella",
+          "isGroup": false
+        },
+        {
+          "name": "Andrew Kouch",
+          "ageCategory": "adult",
+          "notes": "Category: Stella"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Fiona+Wei",
+          "members": [
+            {
+              "name": "George Zhuang",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Fiona Kouch",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Stella"
+        },
+        {
+          "name": "Joanne Lim",
+          "ageCategory": "adult",
+          "notes": "Category: Stella"
+        },
+        {
+          "name": "Michella Kay",
+          "ageCategory": "adult",
+          "notes": "Category: Stella"
+        },
+        {
+          "name": "Jasmine Yang",
+          "ageCategory": "adult",
+          "notes": "Category: Stella",
+          "isGroup": false
+        },
+        {
+          "isGroup": true,
+          "groupName": "Lillian+Alex",
+          "members": [
+            {
+              "name": "Lillian Ng",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Alex Ng",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Stella"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Cindy+Ed",
+          "members": [
+            {
+              "name": "Cindy Lu",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Edward Lu",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Stella"
+        },
+        {
+          "name": "David Tang",
+          "ageCategory": "adult",
+          "notes": "Category: Stella"
+        }
+      ]
     },
     {
       "name": "Table 14",
