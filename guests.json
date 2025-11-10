@@ -1,5 +1,5 @@
 {
-  "expectedGuestCount": 263,
+  "expectedGuestCount": 262,
   "pricePerCategory": {
     "adult": 200,
     "teenager": 115,
@@ -251,10 +251,6 @@
           "notes": "Category: Kinzey:familyfriend_church"
         }
       ]
-    },
-    {
-      "name": "Leo Ng Hrsnya",
-      "ageCategory": "adult"
     },
     {
       "isGroup": true,
@@ -614,27 +610,12 @@
       "notes": "Category: Kinzey Family"
     },
     {
-      "isGroup": true,
-      "groupName": "Linda+Bernard",
-      "members": [
-        {
-          "name": "Linda Alimansyah",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Bernard Fam",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Eva Fam",
-          "ageCategory": "teenager"
-        },
-        {
-          "name": "Phoebe Fam",
-          "ageCategory": "teenager"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
+      "name": "Eva Fam",
+      "ageCategory": "teenager"
+    },
+    {
+      "name": "Phoebe Fam",
+      "ageCategory": "teenager"
     },
     {
       "isGroup": true,
@@ -682,31 +663,13 @@
       ]
     },
     {
-      "isGroup": true,
-      "groupName": "Dicky+Ranti",
-      "members": [
-        {
-          "name": "Dicky Limyadi",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Ranti Limyadi",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Chloe Limyadi",
-          "ageCategory": "teenager",
-          "dietaryRestrictions": "Allergic to all types of nuts, chestnuts, cumin."
-        },
-        {
-          "name": "Kellan Limyadi",
-          "ageCategory": "teenager"
-        },
-        {
-          "name": "Flynn Limyadi",
-          "ageCategory": "child"
-        }
-      ]
+      "name": "Chloe Limyadi",
+      "ageCategory": "teenager",
+      "dietaryRestrictions": "Allergic to all types of nuts, chestnuts, cumin."
+    },
+    {
+      "name": "Kellan Limyadi",
+      "ageCategory": "teenager"
     },
     {
       "isGroup": true,
@@ -786,27 +749,8 @@
       ]
     },
     {
-      "isGroup": true,
-      "groupName": "Marliana+Hanrimpandey+Shir Tyng+Marvin",
-      "members": [
-        {
-          "name": "Marliana Yosepha",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Hanrimpandey Yoseph",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Shir Tyng Teng",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Marvin Yang",
-          "ageCategory": "child"
-        }
-      ],
-      "notes": "Category: Kids"
+      "name": "Marliana Yosepha",
+      "ageCategory": "adult"
     }
   ],
   "tables": [
@@ -1306,12 +1250,6 @@
           "notes": "Category: Stella"
         },
         {
-          "name": "Elizabeth Liaw",
-          "ageCategory": "adult",
-          "notes": "Category: Stella",
-          "isGroup": false
-        },
-        {
           "name": "Emily Liaw",
           "ageCategory": "adult",
           "notes": "Category: Stella",
@@ -1692,7 +1630,64 @@
     },
     {
       "name": "Table 14",
-      "guests": []
+      "guests": [
+        {
+          "isGroup": true,
+          "groupName": "Dicky+Ranti",
+          "members": [
+            {
+              "name": "Ranti Limyadi",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Flynn Limyadi",
+              "ageCategory": "child"
+            },
+            {
+              "name": "Dicky Limyadi",
+              "ageCategory": "adult"
+            }
+          ]
+        },
+        {
+          "isGroup": true,
+          "groupName": "Linda+Bernard",
+          "members": [
+            {
+              "name": "Linda Alimansyah",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Bernard Fam",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Marliana+Hanrimpandey+Shir Tyng+Marvin",
+          "members": [
+            {
+              "name": "Shir Tyng Teng",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Marvin Yang",
+              "ageCategory": "child"
+            },
+            {
+              "name": "Hanrimpandey Yoseph",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kids"
+        },
+        {
+          "name": "Leo Ng Hrsnya",
+          "ageCategory": "adult"
+        }
+      ]
     },
     {
       "name": "Table 15",
