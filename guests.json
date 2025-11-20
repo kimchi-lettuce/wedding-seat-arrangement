@@ -608,118 +608,8 @@
     },
     {
       "isGroup": true,
-      "groupName": "Dajadjang+Harteti",
-      "members": [
-        {
-          "name": "Djadjang Mihardja",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Harteti Naswan",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Lili+Kosmardi",
-      "members": [
-        {
-          "name": "Lili Budianto",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Kosmardi Winarso",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Fenny+Sanusi",
-      "members": [
-        {
-          "name": "Fenny Mintarja",
-          "ageCategory": "adult",
-          "dietaryRestrictions": "1 glutten free"
-        },
-        {
-          "name": "Sanusi Tandy",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Nelson+Sandy",
-      "members": [
-        {
-          "name": "Nelson Chin",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Sandy Hariman",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Suwito-fam",
-      "members": [
-        {
-          "name": "Marsha Mursid",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Dylan Suwito",
-          "ageCategory": "baby"
-        },
-        {
-          "name": "Daniel Suwito",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Evelyn Suwito",
-          "ageCategory": "adult"
-        }
-      ],
-      "notes": "Category: kinzey2"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Tom+Maureen",
-      "members": [
-        {
-          "name": "Maureen Mursid",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Thomas Wong",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Lucas Wong",
-          "ageCategory": "child"
-        },
-        {
-          "name": "Marcus Wong",
-          "ageCategory": "child"
-        }
-      ]
-    },
-    {
-      "isGroup": true,
       "groupName": "yiyeye+danny",
       "members": [
-        {
-          "name": "Yanty Sujono",
-          "ageCategory": "adult"
-        },
         {
           "name": "Melvin Hariman",
           "ageCategory": "adult"
@@ -734,28 +624,6 @@
         }
       ],
       "notes": "Category: Kinzey Family"
-    },
-    {
-      "isGroup": true,
-      "groupName": "Samuel+Elena",
-      "members": [
-        {
-          "name": "Samuel Lee",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Elena Loh",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "David Lee",
-          "ageCategory": "baby"
-        }
-      ]
-    },
-    {
-      "name": "Marliana Yosepha",
-      "ageCategory": "adult"
     }
   ],
   "tables": [
@@ -805,6 +673,10 @@
         },
         {
           "name": "Kasarina Sujono",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Marliana Yosepha",
           "ageCategory": "adult"
         },
         {
@@ -1761,6 +1633,144 @@
               "ageCategory": "teenager"
             }
           ]
+        }
+      ]
+    },
+    {
+      "name": "Table 16",
+      "guests": [
+        {
+          "isGroup": true,
+          "groupName": "Tom+Maureen",
+          "members": [
+            {
+              "name": "Thomas Wong",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Lucas Wong",
+              "ageCategory": "child"
+            },
+            {
+              "name": "Maureen Mursid",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Marcus Wong",
+              "ageCategory": "child"
+            }
+          ]
+        },
+        {
+          "isGroup": true,
+          "groupName": "Suwito-fam",
+          "members": [
+            {
+              "name": "Marsha Mursid",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Dylan Suwito",
+              "ageCategory": "baby"
+            },
+            {
+              "name": "Daniel Suwito",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Evelyn Suwito",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: kinzey2"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Samuel+Elena",
+          "members": [
+            {
+              "name": "Elena Loh",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "David Lee",
+              "ageCategory": "baby"
+            },
+            {
+              "name": "Samuel Lee",
+              "ageCategory": "adult"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Table 17",
+      "guests": [
+        {
+          "name": "Yanty Sujono",
+          "ageCategory": "adult"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Lili+Kosmardi",
+          "members": [
+            {
+              "name": "Lili Budianto",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Kosmardi Winarso",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Fenny+Sanusi",
+          "members": [
+            {
+              "name": "Sanusi Tandy",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Fenny Mintarja",
+              "ageCategory": "adult",
+              "dietaryRestrictions": "1 glutten free"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Nelson+Sandy",
+          "members": [
+            {
+              "name": "Sandy Hariman",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Nelson Chin",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Dajadjang+Harteti",
+          "members": [
+            {
+              "name": "Djadjang Mihardja",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Harteti Naswan",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
         }
       ]
     },
