@@ -9,7 +9,7 @@
   "guests": [],
   "tables": [
     {
-      "name": "Table 1",
+      "name": "Table 10",
       "guests": [
         {
           "name": "Lisa Setiawan",
@@ -399,15 +399,19 @@
           "notes": "Category: Stella"
         },
         {
-          "name": "Rachel Huang",
-          "ageCategory": "adult",
+          "isGroup": true,
+          "groupName": "Rachel Huang + Steines Punithan",
+          "members": [
+            {
+              "name": "Rachel Huang",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Steines Punithan",
+              "ageCategory": "adult"
+            }
+          ],
           "notes": "Category: Stella"
-        },
-        {
-          "name": "Steines Punithan",
-          "ageCategory": "adult",
-          "notes": "Category: Stella",
-          "isGroup": false
         },
         {
           "name": "Victoria Cheng",
@@ -621,7 +625,7 @@
       ]
     },
     {
-      "name": "Table 10",
+      "name": "Table 1",
       "guests": [
         {
           "name": "Armin Mursid",
@@ -1082,6 +1086,7 @@
     },
     {
       "name": "Table 17",
+      "notes": "Strictly family friends - do not add other guests",
       "guests": [
         {
           "name": "Yanty Sujono",
@@ -1223,18 +1228,23 @@
           "groupName": "Richard+Winnie",
           "members": [
             {
+              "name": "Winnie Xu",
+              "ageCategory": "adult",
+              "notes": "Category: Kinzey:highschool-boys_volleyball"
+            },
+            {
               "name": "Richard Lee",
               "ageCategory": "adult",
               "dietaryRestrictions": "Nut allergy",
               "notes": "Category: Kinzey:highschool-boys_volleyball"
-            },
-            {
-              "name": "Winnie Xu",
-              "ageCategory": "adult",
-              "notes": "Category: Kinzey:highschool-boys_volleyball"
             }
           ],
           "notes": "Category: Kinzey:highschool-boys"
+        },
+        {
+          "name": "Jason Jung",
+          "ageCategory": "adult",
+          "notes": "Category: Kinzey:church_highschool"
         },
         {
           "name": "Alec Liu",
@@ -1284,12 +1294,45 @@
             }
           ],
           "notes": "Category: Kinzey:highschool-boys"
+        },
+        {
+          "name": "Sonia Yuan",
+          "ageCategory": "adult",
+          "notes:": "Category: Kinzey:highschool-girls"
+        },
+        {
+          "name": "Sophie Kwon",
+          "ageCategory": "adult",
+          "notes:": "Category: Kinzey:highschool-girls"
         }
       ]
     },
     {
       "name": "Table 19",
       "guests": [
+        {
+          "isGroup": true,
+          "groupName": "Phoebe+Grace",
+          "members": [
+            {
+              "name": "Joseph Day",
+              "ageCategory": "adult",
+              "dietaryRestrictions": "Peanuts",
+              "notes": "Category: Kinzey:church"
+            },
+            {
+              "name": "Phoebe Tao",
+              "ageCategory": "adult",
+              "notes": "Category: Kinzey:church"
+            },
+            {
+              "name": "Grace Chen",
+              "ageCategory": "adult",
+              "notes": "Category: Kinzey:church"
+            }
+          ],
+          "notes": "Category: Kinzey:church"
+        },
         {
           "isGroup": true,
           "groupName": "Anderson & Friends",
@@ -1303,11 +1346,6 @@
               "name": "Anderson Chan",
               "ageCategory": "adult",
               "notes": "Category: Kinzey:highschool-boys"
-            },
-            {
-              "name": "Jason Jung",
-              "ageCategory": "adult",
-              "notes": "Category: Kinzey:church_highschool"
             },
             {
               "name": "Oscar Wu",
@@ -1333,16 +1371,6 @@
               "name": "Roy Zheng",
               "ageCategory": "adult",
               "notes": "Category: Kinzey:highschool-boys"
-            },
-            {
-              "name": "Sonia Yuan",
-              "ageCategory": "adult",
-              "notes:": "Category: Kinzey:highschool-girls"
-            },
-            {
-              "name": "Sophie Kwon",
-              "ageCategory": "adult",
-              "notes:": "Category: Kinzey:highschool-girls"
             }
           ],
           "notes": "Category: Kinzey:highschool-boys"
@@ -1376,11 +1404,6 @@
           "notes": "Category: Kinzey:church"
         },
         {
-          "name": "Stephanie Wu",
-          "ageCategory": "adult",
-          "notes": "Category: Kinzey:church"
-        },
-        {
           "name": "Nathan Chen",
           "ageCategory": "adult",
           "notes": "Category: Kinzey:church"
@@ -1389,11 +1412,6 @@
           "name": "Dickson Lam",
           "ageCategory": "adult",
           "notes": "Category: Kinzey:church"
-        },
-        {
-          "name": "Jenny Tien",
-          "ageCategory": "adult",
-          "notes": "Category: kinzey:church"
         },
         {
           "isGroup": true,
@@ -1435,17 +1453,38 @@
           "groupName": "Ian+Winnie",
           "members": [
             {
-              "name": "Ian Wu",
+              "name": "Winnie Wu",
               "ageCategory": "adult",
               "notes": "Category: Kinzey:church"
             },
             {
-              "name": "Winnie Wu",
+              "name": "Ian Wu",
               "ageCategory": "adult",
               "notes": "Category: Kinzey:church"
             }
           ],
           "notes": "Category: Kinzey:church"
+        },
+        {
+          "name": "Annie Zhang",
+          "ageCategory": "adult",
+          "notes": "Category: kinzey:church"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Fiona+Lina",
+          "members": [
+            {
+              "name": "Fiona Lam",
+              "ageCategory": "adult",
+              "notes": "Category: kinzey:church"
+            },
+            {
+              "name": "Lina Lin",
+              "ageCategory": "adult",
+              "notes": "Category: Kinzey:church"
+            }
+          ]
         }
       ]
     },
@@ -1491,12 +1530,6 @@
           "notes": "TODO: Move this group to a table closer to the stage"
         },
         {
-          "name": "Joseph Day",
-          "ageCategory": "adult",
-          "dietaryRestrictions": "Peanuts",
-          "notes": "Category: Kinzey:church"
-        },
-        {
           "name": "Angus Wong",
           "ageCategory": "adult",
           "notes": "Category: Kinzey:church"
@@ -1505,23 +1538,6 @@
           "name": "Parker Zhu",
           "ageCategory": "adult",
           "dietaryRestrictions": "No ginger no broad beans",
-          "notes": "Category: Kinzey:church"
-        },
-        {
-          "isGroup": true,
-          "groupName": "Phoebe+Grace",
-          "members": [
-            {
-              "name": "Phoebe Tao",
-              "ageCategory": "adult",
-              "notes": "Category: Kinzey:church"
-            },
-            {
-              "name": "Grace Chen",
-              "ageCategory": "adult",
-              "notes": "Category: Kinzey:church"
-            }
-          ],
           "notes": "Category: Kinzey:church"
         },
         {
@@ -1559,17 +1575,12 @@
       "name": "Table 22",
       "guests": [
         {
-          "name": "Peter Chen",
+          "name": "Stephanie Wu",
           "ageCategory": "adult",
-          "notes": "Category: kinzey:church"
+          "notes": "Category: Kinzey:church"
         },
         {
-          "name": "Fiona Lam",
-          "ageCategory": "adult",
-          "notes": "Category: kinzey:church"
-        },
-        {
-          "name": "Annie Zhang",
+          "name": "Jenny Tien",
           "ageCategory": "adult",
           "notes": "Category: kinzey:church"
         },
@@ -1686,9 +1697,9 @@
               "notes": "Category: Kinzey:church"
             },
             {
-              "name": "Lina Lin",
+              "name": "Peter Chen",
               "ageCategory": "adult",
-              "notes": "Category: Kinzey:church"
+              "notes": "Category: kinzey:church"
             },
             {
               "name": "Howard Law",
