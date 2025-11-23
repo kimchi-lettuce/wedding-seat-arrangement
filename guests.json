@@ -1159,51 +1159,9 @@
       "name": "Bridal Table",
       "guests": [
         {
-          "name": "Miu Wong",
-          "ageCategory": "adult",
-          "notes": "Category: Stella"
-        },
-        {
-          "name": "Joanna Law",
-          "ageCategory": "adult",
-          "notes": "Category: Stella"
-        },
-        {
-          "name": "Elizabeth Wang",
+          "name": "Morning Yang",
           "ageCategory": "adult",
           "notes": "Category: Stella",
-          "isGroup": false
-        },
-        {
-          "name": "Jennifer Fang",
-          "ageCategory": "adult",
-          "notes": "Category: Stella",
-          "isGroup": false
-        },
-        {
-          "isGroup": true,
-          "groupName": "Kinzey+Stella",
-          "members": [
-            {
-              "name": "Stella Li",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Kinzey Rahardja",
-              "ageCategory": "adult"
-            }
-          ],
-          "notes": "Category: Stella"
-        },
-        {
-          "name": "Jason He",
-          "ageCategory": "adult",
-          "notes": "Category: kinzey"
-        },
-        {
-          "name": "Jason Wei",
-          "ageCategory": "adult",
-          "notes": "Category: High School",
           "isGroup": false
         },
         {
@@ -1213,10 +1171,52 @@
           "isGroup": false
         },
         {
-          "name": "Morning Yang",
+          "name": "Jason Wei",
+          "ageCategory": "adult",
+          "notes": "Category: High School",
+          "isGroup": false
+        },
+        {
+          "name": "Jason He",
+          "ageCategory": "adult",
+          "notes": "Category: kinzey"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Kinzey+Stella",
+          "members": [
+            {
+              "name": "Kinzey Rahardja",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Stella Li",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Stella"
+        },
+        {
+          "name": "Jennifer Fang",
           "ageCategory": "adult",
           "notes": "Category: Stella",
           "isGroup": false
+        },
+        {
+          "name": "Elizabeth Wang",
+          "ageCategory": "adult",
+          "notes": "Category: Stella",
+          "isGroup": false
+        },
+        {
+          "name": "Joanna Law",
+          "ageCategory": "adult",
+          "notes": "Category: Stella"
+        },
+        {
+          "name": "Miu Wong",
+          "ageCategory": "adult",
+          "notes": "Category: Stella"
         }
       ]
     },
@@ -1415,20 +1415,20 @@
         },
         {
           "isGroup": true,
-          "groupName": "Carmen+Vitou",
+          "groupName": "Anna+TeresaHo",
           "members": [
             {
-              "name": "Carmen Nguyen",
+              "name": "Anna Ho",
               "ageCategory": "adult",
-              "notes": "Category: Kinzey:church"
+              "notes": "Category: Kinzey:familyfriend"
             },
             {
-              "name": "Vitou Seng",
+              "name": "Teresa Ho",
               "ageCategory": "adult",
-              "notes": "Category: Kinzey:church"
+              "dietaryRestrictions": "Peanut allergy.",
+              "notes": "Category: Kinzey:familyfriend_church"
             }
-          ],
-          "notes": "Category: Kinzey:church"
+          ]
         },
         {
           "isGroup": true,
@@ -1586,20 +1586,20 @@
         },
         {
           "isGroup": true,
-          "groupName": "Anna+TeresaHo",
+          "groupName": "Carmen+Vitou",
           "members": [
             {
-              "name": "Anna Ho",
+              "name": "Carmen Nguyen",
               "ageCategory": "adult",
-              "notes": "Category: Kinzey:familyfriend"
+              "notes": "Category: Kinzey:church"
             },
             {
-              "name": "Teresa Ho",
+              "name": "Vitou Seng",
               "ageCategory": "adult",
-              "dietaryRestrictions": "Peanut allergy.",
-              "notes": "Category: Kinzey:familyfriend_church"
+              "notes": "Category: Kinzey:church"
             }
-          ]
+          ],
+          "notes": "Category: Kinzey:church"
         },
         {
           "isGroup": true,

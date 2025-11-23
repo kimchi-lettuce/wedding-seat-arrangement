@@ -422,15 +422,20 @@ function exportForVendor() {
 	})
 
 	// Add summary
-	const totalSeated = tables.value.reduce((sum, table) => {
-		return sum + table.guests.reduce((guestSum, guest) => {
-			return guestSum + (guest.isGroup ? guest.members.length : 1)
+	const guestPoolTable = tables.value.find(t => t.isGuestPool)
+	const totalSeated = tables.value
+		.filter(t => !t.isGuestPool)
+		.reduce((sum, table) => {
+			return sum + table.guests.reduce((guestSum, guest) => {
+				return guestSum + (guest.isGroup ? guest.members.length : 1)
+			}, 0)
 		}, 0)
-	}, 0)
 
-	const totalInPool = guestPool.value.reduce((sum, guest) => {
-		return sum + (guest.isGroup ? guest.members.length : 1)
-	}, 0)
+	const totalInPool = guestPoolTable
+		? guestPoolTable.guests.reduce((sum, guest) => {
+				return sum + (guest.isGroup ? guest.members.length : 1)
+			}, 0)
+		: 0
 
 	output += '='.repeat(50) + '\n'
 	output += 'SUMMARY\n'
