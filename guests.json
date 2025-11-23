@@ -1404,11 +1404,6 @@
           "notes": "Category: Kinzey:church"
         },
         {
-          "name": "Nathan Chen",
-          "ageCategory": "adult",
-          "notes": "Category: Kinzey:church"
-        },
-        {
           "name": "Dickson Lam",
           "ageCategory": "adult",
           "notes": "Category: Kinzey:church"
@@ -1432,17 +1427,16 @@
         },
         {
           "isGroup": true,
-          "groupName": "Marco+Jenny",
+          "groupName": "Alan+Gloria",
           "members": [
             {
-              "name": "Marco Chung",
+              "name": "Alan Lam",
               "ageCategory": "adult",
               "notes": "Category: Kinzey:church"
             },
             {
-              "name": "Jenny Chung",
+              "name": "Glorya Lam",
               "ageCategory": "adult",
-              "dietaryRestrictions": "Lactose Intolerant",
               "notes": "Category: Kinzey:church"
             }
           ],
@@ -1466,9 +1460,57 @@
           "notes": "Category: Kinzey:church"
         },
         {
+          "name": "Sophina Read",
+          "ageCategory": "adult",
+          "dietaryRestrictions": "seafood",
+          "notes": "Category: Kinzey:church"
+        },
+        {
           "name": "Annie Zhang",
           "ageCategory": "adult",
           "notes": "Category: kinzey:church"
+        },
+        {
+          "name": "Erwin Kiwing",
+          "ageCategory": "adult",
+          "notes": "Category: Kinzey:church"
+        },
+        {
+          "name": "Angus Wong",
+          "ageCategory": "adult",
+          "notes": "Category: Kinzey:church"
+        }
+      ]
+    },
+    {
+      "name": "Table 21",
+      "guests": [
+        {
+          "isGroup": true,
+          "groupName": "James+Angie",
+          "members": [
+            {
+              "name": "James Zhang",
+              "ageCategory": "adult",
+              "notes": "Category: Kinzey:church"
+            },
+            {
+              "name": "Angie Zhang",
+              "ageCategory": "adult",
+              "notes": "Category: Kinzey:church"
+            }
+          ],
+          "notes": "Category: Kinzey:church"
+        },
+        {
+          "name": "Jenny Tien",
+          "ageCategory": "adult",
+          "notes": "Category: kinzey:church"
+        },
+        {
+          "name": "Kenny Zhou",
+          "ageCategory": "adult",
+          "notes": "Category: Kinzey:church"
         },
         {
           "isGroup": true,
@@ -1485,26 +1527,10 @@
               "notes": "Category: Kinzey:church"
             }
           ]
-        }
-      ]
-    },
-    {
-      "name": "Table 21",
-      "guests": [
-        {
-          "name": "Kenny Zhou",
-          "ageCategory": "adult",
-          "notes": "Category: Kinzey:church"
         },
         {
           "name": "Wilson Leung",
           "ageCategory": "adult",
-          "notes": "Category: Kinzey:church"
-        },
-        {
-          "name": "Ying Zhang",
-          "ageCategory": "adult",
-          "dietaryRestrictions": "No sugar or carbs",
           "notes": "Category: Kinzey:church"
         },
         {
@@ -1513,24 +1539,7 @@
           "notes": "Category: Kinzey:church"
         },
         {
-          "isGroup": true,
-          "groupName": "Swinson+Ian",
-          "members": [
-            {
-              "name": "Swinson Zhang",
-              "ageCategory": "adult",
-              "notes": "Category: Kinzey:church"
-            },
-            {
-              "name": "Ian Robertson",
-              "ageCategory": "adult",
-              "notes": "Category: Kinzey:church"
-            }
-          ],
-          "notes": "TODO: Move this group to a table closer to the stage"
-        },
-        {
-          "name": "Angus Wong",
+          "name": "Nathan Chen",
           "ageCategory": "adult",
           "notes": "Category: Kinzey:church"
         },
@@ -1557,17 +1566,6 @@
             }
           ],
           "notes": "Category: Kinzey:church"
-        },
-        {
-          "name": "Sophina Read",
-          "ageCategory": "adult",
-          "dietaryRestrictions": "seafood",
-          "notes": "Category: Kinzey:church"
-        },
-        {
-          "name": "Erwin Kiwing",
-          "ageCategory": "adult",
-          "notes": "Category: Kinzey:church"
         }
       ]
     },
@@ -1580,22 +1578,24 @@
           "notes": "Category: Kinzey:church"
         },
         {
-          "name": "Jenny Tien",
+          "name": "Ying Zhang",
           "ageCategory": "adult",
-          "notes": "Category: kinzey:church"
+          "dietaryRestrictions": "No sugar or carbs",
+          "notes": "Category: Kinzey:church"
         },
         {
           "isGroup": true,
-          "groupName": "Carmen+Vitou",
+          "groupName": "Carl+Celeste",
           "members": [
             {
-              "name": "Carmen Nguyen",
+              "name": "Carl Tong",
               "ageCategory": "adult",
               "notes": "Category: Kinzey:church"
             },
             {
-              "name": "Vitou Seng",
+              "name": "Celeste Leong",
               "ageCategory": "adult",
+              "dietaryRestrictions": "No seaweed, kombu, iodised salt.",
               "notes": "Category: Kinzey:church"
             }
           ],
@@ -1772,7 +1772,6 @@
     },
     {
       "name": "Table 25",
-      "notes": "TODO: Split Howard, James+Angie, Carl+Celeste into different tables. Spread them out and rebalance",
       "guests": [
         {
           "isGroup": true,
@@ -1800,15 +1799,33 @@
         },
         {
           "isGroup": true,
-          "groupName": "Alan+Gloria",
+          "groupName": "Marco+Jenny",
           "members": [
             {
-              "name": "Alan Lam",
+              "name": "Marco Chung",
               "ageCategory": "adult",
               "notes": "Category: Kinzey:church"
             },
             {
-              "name": "Glorya Lam",
+              "name": "Jenny Chung",
+              "ageCategory": "adult",
+              "dietaryRestrictions": "Lactose Intolerant",
+              "notes": "Category: Kinzey:church"
+            }
+          ],
+          "notes": "Category: Kinzey:church"
+        },
+        {
+          "isGroup": true,
+          "groupName": "Swinson+Ian",
+          "members": [
+            {
+              "name": "Swinson Zhang",
+              "ageCategory": "adult",
+              "notes": "Category: Kinzey:church"
+            },
+            {
+              "name": "Ian Robertson",
               "ageCategory": "adult",
               "notes": "Category: Kinzey:church"
             }
@@ -1817,34 +1834,16 @@
         },
         {
           "isGroup": true,
-          "groupName": "James+Angie",
+          "groupName": "Carmen+Vitou",
           "members": [
             {
-              "name": "James Zhang",
+              "name": "Carmen Nguyen",
               "ageCategory": "adult",
               "notes": "Category: Kinzey:church"
             },
             {
-              "name": "Angie Zhang",
+              "name": "Vitou Seng",
               "ageCategory": "adult",
-              "notes": "Category: Kinzey:church"
-            }
-          ],
-          "notes": "Category: Kinzey:church"
-        },
-        {
-          "isGroup": true,
-          "groupName": "Carl+Celeste",
-          "members": [
-            {
-              "name": "Carl Tong",
-              "ageCategory": "adult",
-              "notes": "Category: Kinzey:church"
-            },
-            {
-              "name": "Celeste Leong",
-              "ageCategory": "adult",
-              "dietaryRestrictions": "No seaweed, kombu, iodised salt.",
               "notes": "Category: Kinzey:church"
             }
           ],
