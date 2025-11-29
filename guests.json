@@ -81,6 +81,24 @@
       "guests": [
         {
           "isGroup": true,
+          "groupName": "David+Cindy",
+          "members": [
+            {
+              "name": "Cindy Wong",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Chelsea Lee",
+              "ageCategory": "child"
+            },
+            {
+              "name": "David Lee",
+              "ageCategory": "adult"
+            }
+          ]
+        },
+        {
+          "isGroup": true,
           "groupName": "ahpe-fam",
           "members": [
             {
@@ -121,28 +139,6 @@
             },
             {
               "name": "Kiat Hui Rahardja",
-              "ageCategory": "adult"
-            }
-          ]
-        },
-        {
-          "isGroup": true,
-          "groupName": "Dicky+Ranti",
-          "members": [
-            {
-              "name": "Ranti Limyadi",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Flynn Limyadi",
-              "ageCategory": "child"
-            },
-            {
-              "name": "Dicky Limyadi",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Leo Ng Hrsnya",
               "ageCategory": "adult"
             }
           ]
@@ -428,7 +424,7 @@
         },
         {
           "name": "Jonathan Wong",
-          "ageCategory": "teenager",
+          "ageCategory": "adult",
           "notes": "Category: Stella"
         },
         {
@@ -706,6 +702,21 @@
         },
         {
           "isGroup": true,
+          "groupName": "Eddie+Helen",
+          "members": [
+            {
+              "name": "Eddie Lek",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Helen Lek",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
+        },
+        {
+          "isGroup": true,
           "groupName": "Marliana+Hanrimpandey+Shir Tyng+Marvin",
           "members": [
             {
@@ -725,32 +736,14 @@
         },
         {
           "isGroup": true,
-          "groupName": "David+Cindy",
+          "groupName": "Dajadjang+Harteti",
           "members": [
             {
-              "name": "David Lee",
+              "name": "Djadjang Mihardja",
               "ageCategory": "adult"
             },
             {
-              "name": "Cindy Wong",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Chelsea Lee",
-              "ageCategory": "child"
-            }
-          ]
-        },
-        {
-          "isGroup": true,
-          "groupName": "Eddie+Helen",
-          "members": [
-            {
-              "name": "Eddie Lek",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Helen Lek",
+              "name": "Harteti Naswan",
               "ageCategory": "adult"
             }
           ],
@@ -1140,18 +1133,25 @@
         },
         {
           "isGroup": true,
-          "groupName": "Dajadjang+Harteti",
+          "groupName": "Dicky+Ranti",
           "members": [
             {
-              "name": "Djadjang Mihardja",
+              "name": "Leo Ng Hrsnya",
               "ageCategory": "adult"
             },
             {
-              "name": "Harteti Naswan",
+              "name": "Ranti Limyadi",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Flynn Limyadi",
+              "ageCategory": "child"
+            },
+            {
+              "name": "Dicky Limyadi",
               "ageCategory": "adult"
             }
-          ],
-          "notes": "Category: Kinzey Family"
+          ]
         }
       ]
     },

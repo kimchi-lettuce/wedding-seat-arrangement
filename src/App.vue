@@ -391,67 +391,146 @@ function updateTableName(tableId, newName) {
 }
 
 /**
- * Export for vendor
+ * Escape CSV field (handle quotes and commas)
+ */
+function escapeCsvField(field) {
+	if (field === null || field === undefined) {
+		return ''
+	}
+	const str = String(field)
+	if (str.includes(',') || str.includes('"') || str.includes('\n')) {
+		return `"${str.replace(/"/g, '""')}"`
+	}
+	return str
+}
+
+/**
+ * Sort tables for export (Bridal Table first, then numbered tables, then Crew Table)
+ */
+function sortTablesForExport(tables) {
+	return [...tables].sort((a, b) => {
+		const aName = a.name.toLowerCase()
+		const bName = b.name.toLowerCase()
+		
+		// Bridal Table comes first
+		if (aName.includes('bridal')) return -1
+		if (bName.includes('bridal')) return 1
+		
+		// Crew Table comes last
+		if (aName.includes('crew')) return 1
+		if (bName.includes('crew')) return -1
+		
+		// Extract numbers from table names for numeric sorting
+		const aMatch = a.name.match(/\d+/)
+		const bMatch = b.name.match(/\d+/)
+		
+		if (aMatch && bMatch) {
+			return parseInt(aMatch[0]) - parseInt(bMatch[0])
+		}
+		
+		// If one has a number and the other doesn't, number comes first
+		if (aMatch) return -1
+		if (bMatch) return 1
+		
+		// Otherwise, alphabetical
+		return a.name.localeCompare(b.name)
+	})
+}
+
+/**
+ * Export for vendor - generates two CSV files
  */
 function exportForVendor() {
-	let output = 'WEDDING SEATING ARRANGEMENT\n'
-	output += '='.repeat(50) + '\n\n'
-
-	tables.value.forEach(table => {
-		output += `${table.name.toUpperCase()}\n`
-		output += '-'.repeat(table.name.length) + '\n'
-
-		if (table.guests.length === 0) {
-			output += '(No guests assigned)\n'
-		} else {
-			let position = 1
-			table.guests.forEach(guest => {
-				if (guest.isGroup) {
-					guest.members.forEach(memberName => {
-						output += `${position}. ${memberName} (${guest.groupName})\n`
-						position++
+	const dateStr = new Date().toISOString().split('T')[0]
+	
+	// Filter out guest pool table and sort
+	const regularTables = sortTablesForExport(tables.value.filter(t => !t.isGuestPool))
+	
+	// Build seating arrangement CSV
+	let seatingCsv = 'Guest Name,Indicate if teenager, child, infant, highchair required\n'
+	const dietaryRows = []
+	
+	regularTables.forEach(table => {
+		let seatNumber = 1
+		
+		// Add table name as a header row
+		seatingCsv += `${escapeCsvField(table.name)},\n`
+		
+		table.guests.forEach(guest => {
+			if (guest.isGroup && guest.members) {
+				guest.members.forEach(member => {
+					const name = member.name || ''
+					const ageCategory = member.ageCategory || 'adult'
+					// Only show age category if not adult (blank for adults)
+					const ageDisplay = ageCategory === 'baby' ? 'high chair' : ageCategory === 'adult' ? '' : ageCategory
+					
+					seatingCsv += `${escapeCsvField(name)},${escapeCsvField(ageDisplay)}\n`
+					
+					// Add to dietary requirements if they have restrictions
+					if (member.dietaryRestrictions) {
+						dietaryRows.push({
+							name: name,
+							tableNumber: table.name,
+							seatNumber: seatNumber,
+							dietaryRequirement: member.dietaryRestrictions
+						})
+					}
+					
+					seatNumber++
+				})
+			} else {
+				const name = guest.name || ''
+				const ageCategory = guest.ageCategory || 'adult'
+				// Only show age category if not adult (blank for adults)
+				const ageDisplay = ageCategory === 'baby' ? 'high chair' : ageCategory === 'adult' ? '' : ageCategory
+				
+				seatingCsv += `${escapeCsvField(name)},${escapeCsvField(ageDisplay)}\n`
+				
+				// Add to dietary requirements if they have restrictions
+				if (guest.dietaryRestrictions) {
+					dietaryRows.push({
+						name: name,
+						tableNumber: table.name,
+						seatNumber: seatNumber,
+						dietaryRequirement: guest.dietaryRestrictions
 					})
-				} else {
-					output += `${position}. ${guest.name}\n`
-					position++
 				}
-			})
-		}
-
-		output += '\n'
+				
+				seatNumber++
+			}
+		})
+		
+		// Add blank row between tables for readability
+		seatingCsv += ',\n'
 	})
-
-	// Add summary
-	const guestPoolTable = tables.value.find(t => t.isGuestPool)
-	const totalSeated = tables.value
-		.filter(t => !t.isGuestPool)
-		.reduce((sum, table) => {
-			return sum + table.guests.reduce((guestSum, guest) => {
-				return guestSum + (guest.isGroup ? guest.members.length : 1)
-			}, 0)
-		}, 0)
-
-	const totalInPool = guestPoolTable
-		? guestPoolTable.guests.reduce((sum, guest) => {
-				return sum + (guest.isGroup ? guest.members.length : 1)
-			}, 0)
-		: 0
-
-	output += '='.repeat(50) + '\n'
-	output += 'SUMMARY\n'
-	output += '-'.repeat(50) + '\n'
-	output += `Total guests: ${totalInPool + totalSeated}\n`
-	output += `Seated: ${totalSeated}\n`
-	output += `Unseated: ${totalInPool}\n`
-
-	// Create download
-	const blob = new Blob([output], { type: 'text/plain' })
-	const url = URL.createObjectURL(blob)
-	const a = document.createElement('a')
-	a.href = url
-	a.download = `wedding-seating-${new Date().toISOString().split('T')[0]}.txt`
-	a.click()
-	URL.revokeObjectURL(url)
+	
+	// Build dietary requirements CSV
+	let dietaryCsv = 'Name,Table Number,Seat Number,Dietary Requirement\n'
+	dietaryRows.forEach(row => {
+		dietaryCsv += `${escapeCsvField(row.name)},${escapeCsvField(row.tableNumber)},${escapeCsvField(row.seatNumber)},${escapeCsvField(row.dietaryRequirement)}\n`
+	})
+	
+	// Download seating arrangement CSV
+	const seatingBlob = new Blob([seatingCsv], { type: 'text/csv;charset=utf-8;' })
+	const seatingUrl = URL.createObjectURL(seatingBlob)
+	const seatingLink = document.createElement('a')
+	seatingLink.href = seatingUrl
+	seatingLink.download = `wedding-seating-${dateStr}.csv`
+	seatingLink.click()
+	URL.revokeObjectURL(seatingUrl)
+	
+	// Download dietary requirements CSV (if there are any)
+	if (dietaryRows.length > 0) {
+		setTimeout(() => {
+			const dietaryBlob = new Blob([dietaryCsv], { type: 'text/csv;charset=utf-8;' })
+			const dietaryUrl = URL.createObjectURL(dietaryBlob)
+			const dietaryLink = document.createElement('a')
+			dietaryLink.href = dietaryUrl
+			dietaryLink.download = `wedding-dietary-requirements-${dateStr}.csv`
+			dietaryLink.click()
+			URL.revokeObjectURL(dietaryUrl)
+		}, 100)
+	}
 }
 
 // Lifecycle
