@@ -232,24 +232,28 @@
           "groupName": "Jason+Nikki",
           "members": [
             {
-              "name": "Jason Alimansyah",
+              "name": "Nikki Mandini",
               "ageCategory": "adult"
             },
             {
-              "name": "Nikki Mandini",
+              "name": "Jason Alimansyah",
               "ageCategory": "adult"
             }
           ],
           "notes": "Category: Kinzey Family"
         },
         {
-          "name": "Sheren Mursid",
+          "name": "Leo Ng",
           "ageCategory": "adult"
         },
         {
           "name": "Ke Ni Alimansyah",
           "ageCategory": "adult",
           "notes": "Category: Kinzey:relative"
+        },
+        {
+          "name": "Sheren Mursid",
+          "ageCategory": "adult"
         },
         {
           "isGroup": true,
@@ -262,14 +266,6 @@
             {
               "name": "Denny Watihenu",
               "ageCategory": "adult"
-            },
-            {
-              "name": "Vincent Watihenu",
-              "ageCategory": "teenager"
-            },
-            {
-              "name": "Denzel Watihenu",
-              "ageCategory": "teenager"
             }
           ],
           "notes": "Category: Kinzey Family"
@@ -279,15 +275,23 @@
           "groupName": "Samuel+Agnes",
           "members": [
             {
-              "name": "Agnes Alimansjah",
+              "name": "Samuel Lin",
               "ageCategory": "adult"
             },
             {
-              "name": "Samuel Lin",
+              "name": "Agnes Alimansjah",
               "ageCategory": "adult"
             }
           ],
           "notes": "Category: Kinzey Family"
+        },
+        {
+          "name": "Frieska Hermansjah",
+          "ageCategory": "adult"
+        },
+        {
+          "name": "Charina Hermansjah",
+          "ageCategory": "adult"
         }
       ]
     },
@@ -624,24 +628,41 @@
       "name": "Table 13",
       "guests": [
         {
-          "name": "Armin Mursid",
-          "ageCategory": "adult"
+          "isGroup": true,
+          "groupName": "Marliana+Hanrimpandey+Shir Tyng+Marvin",
+          "members": [
+            {
+              "name": "Shir Tyng Teng",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Marvin Yang",
+              "ageCategory": "child"
+            },
+            {
+              "name": "Hanrimpandey Yoseph",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kinzey:relatives"
         },
         {
-          "name": "Yanni Tjay",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Mutiara Dewi",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Fie Lan Jauw",
-          "ageCategory": "adult"
-        },
-        {
-          "name": "Meilina Limyadi",
-          "ageCategory": "adult"
+          "isGroup": true,
+          "groupName": "Dicky+Ranti",
+          "members": [
+            {
+              "name": "Ranti Ng",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Flynn Limyadi",
+              "ageCategory": "child"
+            },
+            {
+              "name": "Dicky Limyadi",
+              "ageCategory": "adult"
+            }
+          ]
         },
         {
           "isGroup": true,
@@ -683,7 +704,7 @@
       ]
     },
     {
-      "name": "Table 8",
+      "name": "Table 9",
       "guests": [
         {
           "isGroup": true,
@@ -717,40 +738,6 @@
         },
         {
           "isGroup": true,
-          "groupName": "Marliana+Hanrimpandey+Shir Tyng+Marvin",
-          "members": [
-            {
-              "name": "Shir Tyng Teng",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Marvin Yang",
-              "ageCategory": "child"
-            },
-            {
-              "name": "Hanrimpandey Yoseph",
-              "ageCategory": "adult"
-            }
-          ],
-          "notes": "Category: Kinzey:relatives"
-        },
-        {
-          "isGroup": true,
-          "groupName": "Dajadjang+Harteti",
-          "members": [
-            {
-              "name": "Djadjang Mihardja",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Harteti Naswan",
-              "ageCategory": "adult"
-            }
-          ],
-          "notes": "Category: Kinzey Family"
-        },
-        {
-          "isGroup": true,
           "groupName": "Samuel+Hannah",
           "members": [
             {
@@ -759,6 +746,32 @@
             },
             {
               "name": "Hannah Tang",
+              "ageCategory": "adult"
+            }
+          ]
+        },
+        {
+          "isGroup": true,
+          "groupName": "Armin+Yanni+Mutiara+Fie Lan+Meilina",
+          "members": [
+            {
+              "name": "Fie Lan Jauw",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Meilina Limyadi",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Mutiara Dewi",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Armin Mursid",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Yanni Tjay",
               "ageCategory": "adult"
             }
           ]
@@ -944,12 +957,22 @@
       "guests": [
         {
           "isGroup": true,
-          "groupName": "pipik",
+          "groupName": "Vincent+Denzel Watihenu",
           "members": [
             {
-              "name": "Frieska Hermansjah",
-              "ageCategory": "adult"
+              "name": "Vincent Watihenu",
+              "ageCategory": "teenager"
             },
+            {
+              "name": "Denzel Watihenu",
+              "ageCategory": "teenager"
+            }
+          ]
+        },
+        {
+          "isGroup": true,
+          "groupName": "Riley+Natasha Chandra",
+          "members": [
             {
               "name": "Riley Chandra",
               "ageCategory": "child"
@@ -962,7 +985,7 @@
         },
         {
           "isGroup": true,
-          "groupName": "Yayi",
+          "groupName": "Dominique+Charlize Tran",
           "members": [
             {
               "name": "Dominique Tran",
@@ -971,10 +994,6 @@
             {
               "name": "Charlize Tran",
               "ageCategory": "child"
-            },
-            {
-              "name": "Charina Hermansjah",
-              "ageCategory": "adult"
             }
           ]
         },
@@ -983,11 +1002,11 @@
           "groupName": "Eva+Phoebe Fam",
           "members": [
             {
-              "name": "Eva Fam",
+              "name": "Phoebe Fam",
               "ageCategory": "teenager"
             },
             {
-              "name": "Phoebe Fam",
+              "name": "Eva Fam",
               "ageCategory": "teenager"
             }
           ]
@@ -1078,9 +1097,24 @@
       ]
     },
     {
-      "name": "Table 9",
+      "name": "Table 8",
       "notes": "Strictly family friends - do not add other guests",
       "guests": [
+        {
+          "isGroup": true,
+          "groupName": "Dajadjang+Harteti",
+          "members": [
+            {
+              "name": "Djadjang Mihardja",
+              "ageCategory": "adult"
+            },
+            {
+              "name": "Harteti Naswan",
+              "ageCategory": "adult"
+            }
+          ],
+          "notes": "Category: Kinzey Family"
+        },
         {
           "name": "Yanty Sujono",
           "ageCategory": "adult"
@@ -1130,28 +1164,6 @@
             }
           ],
           "notes": "Category: Kinzey Family"
-        },
-        {
-          "isGroup": true,
-          "groupName": "Dicky+Ranti",
-          "members": [
-            {
-              "name": "Leo Ng",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Ranti Ng",
-              "ageCategory": "adult"
-            },
-            {
-              "name": "Flynn Limyadi",
-              "ageCategory": "child"
-            },
-            {
-              "name": "Dicky Limyadi",
-              "ageCategory": "adult"
-            }
-          ]
         }
       ]
     },
