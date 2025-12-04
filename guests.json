@@ -1520,11 +1520,6 @@
           "notes": "Category: kinzey:church"
         },
         {
-          "name": "Kenny Zhou",
-          "ageCategory": "adult",
-          "notes": "Category: Kinzey:church"
-        },
-        {
           "isGroup": true,
           "groupName": "Fiona+Lina",
           "members": [
@@ -1535,6 +1530,11 @@
             },
             {
               "name": "Lina Lin",
+              "ageCategory": "adult",
+              "notes": "Category: Kinzey:church"
+            },
+            {
+              "name": "Vincent Chen",
               "ageCategory": "adult",
               "notes": "Category: Kinzey:church"
             }
@@ -1704,14 +1704,14 @@
           "groupName": "Erwin+Cecilia",
           "members": [
             {
-              "name": "Vincent Chen",
-              "ageCategory": "adult",
-              "notes": "Category: Kinzey:church"
-            },
-            {
               "name": "Peter Chen",
               "ageCategory": "adult",
               "notes": "Category: kinzey:church"
+            },
+            {
+              "name": "Kenny Zhou",
+              "ageCategory": "adult",
+              "notes": "Category: Kinzey:church"
             },
             {
               "name": "Howard Law",
