@@ -103,6 +103,7 @@
 				</button>
 				<button @click="addTable" v-if="currentView === 'arrangement'">+ Add Table</button>
 				<button @click="exportForVendor" class="vendor-btn">📋 Export for Vendor</button>
+				<button @click="exportForVendorJSON" class="vendor-btn">📋 Export for Vendor JSON</button>
 			</div>
 		</header>
 
@@ -531,6 +532,69 @@ function exportForVendor() {
 			URL.revokeObjectURL(dietaryUrl)
 		}, 100)
 	}
+}
+
+/**
+ * Export for vendor JSON - generates a JSON file mapping full names to table numbers
+ */
+function exportForVendorJSON() {
+	const dateStr = new Date().toISOString().split('T')[0]
+	
+	// Filter out guest pool table and crew tables
+	const regularTables = tables.value.filter(t => {
+		if (t.isGuestPool) return false
+		const tableNameLower = (t.name || '').toLowerCase()
+		return !tableNameLower.includes('crew')
+	})
+	
+	/**
+	 * Transform table name to remove "Table" prefix
+	 * Examples: "Table 1" -> "1", "Bridal Table" -> "Bridal", "Table 5" -> "5"
+	 */
+	function transformTableName(tableName) {
+		if (!tableName) return tableName
+		
+		// Remove "Table" prefix (case-insensitive) and trim whitespace
+		let transformed = tableName.replace(/^table\s+/i, '').trim()
+		transformed = transformed.replace(/\s+table$/i, '').trim()
+		
+		return transformed
+	}
+	
+	// Build JSON object where keys are full names and values are table numbers
+	const nameToTableMap = {}
+	
+	regularTables.forEach(table => {
+		const tableValue = transformTableName(table.name)
+		
+		table.guests.forEach(guest => {
+			if (guest.isGroup && guest.members) {
+				guest.members.forEach(member => {
+					const name = member.name || ''
+					if (name) {
+						nameToTableMap[name] = tableValue
+					}
+				})
+			} else {
+				const name = guest.name || ''
+				if (name) {
+					nameToTableMap[name] = tableValue
+				}
+			}
+		})
+	})
+	
+	// Convert to JSON string with pretty formatting
+	const jsonString = JSON.stringify(nameToTableMap, null, 2)
+	
+	// Download JSON file
+	const jsonBlob = new Blob([jsonString], { type: 'application/json;charset=utf-8;' })
+	const jsonUrl = URL.createObjectURL(jsonBlob)
+	const jsonLink = document.createElement('a')
+	jsonLink.href = jsonUrl
+	jsonLink.download = `wedding-seating-${dateStr}.json`
+	jsonLink.click()
+	URL.revokeObjectURL(jsonUrl)
 }
 
 // Lifecycle
